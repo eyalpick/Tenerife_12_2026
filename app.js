@@ -37,12 +37,16 @@ function renderSidebar() {
 
   $("lodging-card").innerHTML = `<h2 class="card-title"><i class="fa-solid fa-bed"></i> לינה</h2>` + LODGINGS.map(l => `<div class="lodge">
     <h3>${l.title}</h3><div class="kv">📅 ${l.dates}</div><div class="kv"><b>אישור:</b> <code>${l.ref}</code></div>
+    ${l.onlineCheckin ? `<div class="status-ok"><i class="fa-solid fa-circle-check"></i> ${l.onlineCheckin}</div>` : ""}
     <div class="kv">📍 ${l.addr}</div><div class="kv"><b>GPS:</b> <code>${l.gps}</code></div>
     <div class="kv"><b>צ'ק-אין:</b> ${l.checkin} · <b>צ'ק-אאוט:</b> ${l.checkout}</div><div class="kv">🅿️ ${l.parking}</div>
     <div class="muted small">${l.note}</div>
+    ${l.guide ? `<details class="lodge-guide"><summary><i class="fa-solid fa-key"></i> הוראות כניסה, חניה B52 וצ'ק-אאוט</summary><ul>` +
+      l.guide.map(g => `<li><b>${g.h}:</b> ${g.t}</li>`).join("") + `</ul></details>` : ""}
     <div class="btnrow"><a class="btn" target="_blank" rel="noopener" href="${l.maps}"><i class="fa-solid fa-map-pin"></i> Google Maps</a>
     <a class="btn green" href="tel:${l.phone}"><i class="fa-solid fa-phone"></i> חיוג</a>
-    <a class="btn green" target="_blank" rel="noopener" href="https://wa.me/${l.phone.replace('+', '')}"><i class="fa-brands fa-whatsapp"></i> ווטסאפ</a></div></div>`).join("") +
+    <a class="btn green" target="_blank" rel="noopener" href="https://wa.me/${l.phone.replace('+', '')}"><i class="fa-brands fa-whatsapp"></i> ווטסאפ</a>
+    ${l.phoneAlt ? `<a class="btn ghost small" href="tel:${l.phoneAlt}"><i class="fa-solid fa-phone"></i> טל׳ נוסף</a>` : ""}</div></div>`).join("") +
     `<div class="muted small">🔑 קודי הגישה לדירות שמורים במייל/בקובץ האישי – לא מפורסמים באתר.</div>`;
 
   $("docs-card").innerHTML = `<h2 class="card-title"><i class="fa-solid fa-folder-open"></i> מסמכים ושוברים</h2><div class="doc-list">` +

@@ -19,11 +19,20 @@ const CAR = {
 };
 
 const LODGINGS = [
-  { id: "north", title: "דירת צפון – Apartamento con vistas al jardín", dates: "05.12 – 08.12 (3 לילות)", ref: "5720.107.095",
-    addr: "Calle Manuel Yanes Barreto, 1, 38400 Puerto de la Cruz", gps: "N 28° 24.664, W 16° 33.552", phone: "+34600657686",
-    checkin: "15:00–00:00", checkout: "עד 11:00", parking: "חניה פרטית במקום – חינם",
+  { id: "north", title: "דירת צפון – Apartamento con vistas al jardín (Beach Garden Residences)", dates: "05.12 – 08.12 (3 לילות)", ref: "5720.107.095",
+    addr: "Calle Manuel Yanes Barreto, 1, Edificio Bahía Playa II (Bahia 2), דירה 1008, קומה 1, 38400 Puerto de la Cruz", gps: "N 28° 24.664, W 16° 33.552", phone: "+34604971047", phoneAlt: "+34600657686",
+    checkin: "15:00–00:00", checkout: "עד 11:00", onlineCheckin: "רישום אונליין הושלם ✅ (פתיחה ראשונה ב-Virtual Keys)",
+    parking: "חניה פרטית חינם – מקום B52 (חניון תת-קרקעי)",
     maps: "https://www.google.com/maps/place/C.+Manuel+Yanes+Barreto,+1,+38400+Puerto+de+la+Cruz,+Santa+Cruz+de+Tenerife,+%D7%A1%D7%A4%D7%A8%D7%93%E2%80%AD/@28.4107896,-16.5590887,17z/data=!3m1!4b1!4m6!3m5!1s0xc6a7fc03290d9a5:0x442542b5218f7bb2!8m2!3d28.4107896!4d-16.5590887!16s%2Fg%2F11c19srg4h",
-    note: "חדר שינה + סלון + מטבח מלא, מדיח ומכונת כביסה." },
+    note: "חדר שינה + סלון + מטבח מלא, מדיח ומכונת כביסה. סופר Hiperdino צמוד במתחם (דקה הליכה).",
+    guide: [
+      { h: "כניסה לבניין ולדירה 1008", t: "לוחצים על כפתור check-in באינטרקום של הבניין (הקבלה פותחת) → מעלית לקומה 1 → ביציאה מהמעלית ימינה במסדרון לדירה 1008 → פתיחה ראשונה דרך קישור ה-Virtual Keys." },
+      { h: "מפתחות וצ׳יפים על השיש במטבח", t: "מפתח פיזי לדירה (להשתמש בו שוטף במקום הגישה האלקטרונית), צ׳יפ כחול (כל דלתות המתחם), צ׳יפ אדום (3 הבריכות בקומת הקרקע, כולל גדולה מחוממת), צ׳יפ שחור (בריכה פנורמית על גג הבניין הסמוך), ושלט לחניון." },
+      { h: "הגעה לחניה B52 ברכב", t: "יורדים בסמטה שבין הבריכות ל-Bahía Gym → בתחתית 2 דלתות חומות מימין → נכנסים בדלת הראשונה → ממשיכים ימינה במסדרון הפנימי אל חניה B52." },
+      { h: "מעבר רגלי מהדירה לחניה B52", t: "יוצאים מהדירה ושמאלה עד הדלת החוצה → הולכים במסדרון מעל הבריכות → נכנסים לבניין הסמוך מעל חדר הכושר → מעלית לקומה -2 → פתיחה בצ׳יפ → חניה B52 כמה מטרים מימין." },
+      { h: "Wi-Fi ומתקנים", t: "רשת Livebox7-323B (חיבור מהיר בסריקת QR שעל הראוטר; הסיסמה שמורה מקומית). פחי אשפה ומחזור (כחול/צהוב/ירוק/חום) ברחוב מול סופר Hiperdino." },
+      { h: "כללים וצ׳ק-אאוט (עד 11:00)", t: "אין לזרוק נייר טואלט לאסלה (לפח בלבד); שעות שקט 22:00–10:00; להשקות עציצים במרפסת ידנית. בצ׳ק-אאוט: לעדכן שעת עזיבה, להשאיר מפתח+צ׳יפים+שלט על השיש במטבח, כלים נקיים, לרוקן מקרר וחובה לפנות את כל האשפה לפחים ברחוב." }
+    ] },
   { id: "south", title: "דירת דרום – Las Americas Pool & Private Patio Apartment 10", dates: "08.12 – 12.12 (4 לילות)", ref: "5739.209.307",
     addr: "Avenida Antonio Dominguez, 42 Bloque 4 - 7, 38660 Playa de las Américas", gps: "N 28° 3.397, W 16° 43.510", phone: "+34628298987",
     checkin: "14:00–23:00", checkout: "עד 10:00", parking: "חניה פרטית במקום – 12 € ליום",
@@ -33,6 +42,9 @@ const LODGINGS = [
 
 // days: which day cards show this booking
 const ACTIVITIES = [
+  { days: [2], icon: "fa-music", title: "מופע גוספל – Cinque Cullar (Teatro Leal)", ref: "הזמנה 3026WlAsl8tX · כרטיסים: X3KD8JMK, CGY1YD2S · אישור 981992",
+    when: "ראשון 06.12 – פתיחת דלתות 19:30, תחילת מופע 20:00 (עד ~21:45)", meet: "Patio 2, Fila I, Butaca 17 & 19 (מושבים צמודים). Calle Obispo Rey Redondo 50, La Laguna. אין כניסה למאחרים – להביא דרכון מקורי.",
+    price: "61.60 € לזוג (30.80 € לכרטיס) – שולם במלואו (ללא החזר).", maps: "https://www.google.com/maps/search/?api=1&query=Teatro+Leal+San+Cristobal+de+La+Laguna" },
   { days: [5], icon: "fa-ship", title: "שייט לווייתנים ודולפינים – Travelin' Lady", ref: "GYGKBF3FWKXR (GetYourGuide)",
     when: "רביעי 09.12 – יציאה 09:00 (עד 10:30)", meet: "התייצבות ברציף הדייגים ב-Los Cristianos ב-08:30: הפס הכחול על הרצפה → שער ירוק → קיוסק מס׳ 2",
     price: "59.80 € לזוג (חיוב 06.12, ביטול חינם עד 08.12 09:00)", maps: "https://www.google.com/maps/place/Travelin+Lady+Tenerife/@28.0494058,-16.7190012,17z/data=!3m1!4b1!4m6!3m5!1s0xc6a982b7e0d010b:0x9de9fa43718cf7f!8m2!3d28.0494058!4d-16.7190012!16s%2Fg%2F11cn3pn7s8" },

@@ -27,8 +27,14 @@ const ITINERARY = [
    {
     "time": "18:45–19:15",
     "tag": "חובה",
-    "html": "<strong>צ'ק-אין בדירה (<code>Apartamento con vistas al jardín</code>):</strong> חניה פרטית חינם במקום, פריקת מזוודות והתארגנות קלה (אישור <code>5720.107.095</code>).",
-    "sub": [],
+    "html": "<strong>צ'ק-אין בדירה (<code>Apartamento con vistas al jardín</code> – <code>Edificio Bahía Playa II</code>, דירה <code>1008</code>, קומה <code>1</code>):</strong> רישום אונליין הושלם ✅, חניה פרטית חינם במקום <strong><code>B52</code></strong>, פריקת מזוודות והתארגנות קלה (אישור <code>5720.107.095</code>).",
+    "sub": [
+     "<strong>כניסה לבניין ולדירה:</strong> לוחצים על כפתור <code>check-in</code> באינטרקום של הבניין (הקבלה פותחת) ⬅ מעלית לקומה <code>1</code> ⬅ ביציאה מהמעלית ימינה במסדרון לדירה <strong><code>1008</code></strong> ⬅ פתיחה ראשונה דרך קישור ה-<code>Virtual Keys</code>.",
+     "<strong>מפתח, צ'יפים ושלט על השיש במטבח:</strong> מפתח פיזי (לשימוש שוטף), צ'יפ <strong>כחול</strong> (דלתות המתחם), צ'יפ <strong>אדום</strong> (3 הבריכות בקומת הקרקע כולל גדולה מחוממת), צ'יפ <strong>שחור</strong> (בריכה פנורמית על גג הבניין הסמוך), ושלט לחניון.",
+     "<strong>הגעה לחניה <code>B52</code> ברכב:</strong> יורדים בסמטה שבין הבריכות ל-<code>Bahía Gym</code> ⬅ בתחתית 2 דלתות חומות מימין ⬅ נכנסים דרך <strong>הדלת הראשונה</strong> ⬅ ממשיכים ימינה במסדרון הפנימי אל חניה <strong><code>B52</code></strong>.",
+     "<strong>מעבר רגלי מהדירה לחניה <code>B52</code>:</strong> יוצאים מהדירה ושמאלה עד הדלת החוצה ⬅ הולכים במסדרון מעל הבריכות ⬅ נכנסים לבניין הסמוך מעל חדר הכושר ⬅ מעלית לקומה <code>-2</code> ⬅ פתיחה בצ'יפ ⬅ חניה <strong><code>B52</code></strong> כמה מטרים מימין.",
+     "<strong><code>Wi-Fi</code>, סופר וכללים:</strong> רשת <code>Livebox7-323B</code> (חיבור מהיר ב-<code>QR</code> שעל הראוטר); סופר <code>Hiperdino</code> נמצא ממש בתוך המתחם (דקה הליכה) ופחי המחזור ברחוב מולו; אין לזרוק נייר טואלט לאסלה (לפח בלבד); שעות שקט <code>22:00–10:00</code>."
+    ],
     "stops": [
      2
     ]
@@ -238,14 +244,14 @@ const ITINERARY = [
    {
     "time": "19:00–20:00",
     "tag": "מומלץ",
-    "html": "<strong>שיטוט בין אורות חג המולד ברחובות הקולוניאליים וארוחת טאפאס:</strong> רחוב <code>Calle Carrera</code>, שוק חג המולד, עצירה לכוס ייין מקומי, טאפאס וקפה <code>Barraquito</code>.",
+    "html": "<strong>שיטוט בין אורות חג המולד ברחובות הקולוניאליים וארוחת טאפאס:</strong> רחוב <code>Calle Carrera</code>, שוק חג המולד, עצירה לכוס יין מקומי, טאפאס וקפה <code>Barraquito</code>. <em>(דגש: פתיחת דלתות ב-<code>Teatro Leal</code> ב-<code>19:30</code> – להגיע בזמן לפני <code>20:00</code>!)</em>.",
     "sub": [],
     "stops": []
    },
    {
     "time": "20:00–21:45",
     "tag": "חובה",
-    "html": "<strong>מופע פסטיבל הגוספל ה-21 בתיאטרון ההיסטורי <code>Teatro Leal</code>: <code>Cinque Cullar &amp; The International Peace Troupe</code>!</strong> מופע גוספל אנרגטי וסוחף בתיאטרון בארוקי מפואר מ-1915 (כרטיסים דרך <code>Tickety.es</code>).",
+    "html": "<strong>מופע פסטיבל הגוספל ה-21 בתיאטרון ההיסטורי <code>Teatro Leal</code>: <code>Cinque Cullar &amp; The International Peace Troupe</code> (הוזמן ב-<code>Tickety.es</code> – ✅):</strong> מס' הזמנה <strong><code>3026WlAsl8tX</code></strong> (אישור תשלום <code>981992</code>), קודי כרטיסים <strong><code>X3KD8JMK</code></strong> ו-<strong><code>CGY1YD2S</code></strong>, מושבים צמודים <code>Patio 2, Fila I, Butaca 17 &amp; 19</code>. מחיר: <strong><code>61.60 €</code></strong> לזוג (<code>30.80 €</code> לכרטיס, שולם במלואו, ללא החזר). פתיחת דלתות ב-<strong><code>19:30</code></strong>, תחילת מופע ב-<strong><code>20:00</code></strong> (<strong>אין כניסה למאחרים</strong>, מומלץ להביא דרכון מקורי).",
     "sub": [],
     "stops": [
      8
@@ -365,7 +371,7 @@ const ITINERARY = [
     "lat": 28.4883,
     "lng": -16.3162,
     "maps": "https://www.google.com/maps/search/?api=1&query=Teatro+Leal+San+Cristobal+de+La+Laguna",
-    "notes": "מופע Cinque Cullar & The International Peace Troupe בתיאטרון בארוקי מפואר מ-1915."
+    "notes": "הוזמן ב-Tickety.es (✅) | הזמנה 3026WlAsl8tX | כרטיסים: X3KD8JMK, CGY1YD2S | מושבים צמודים: Patio 2, Fila I, Butaca 17 & 19 | 61.60 € שולם במלואו | פתיחת דלתות 19:30, תחילת מופע 20:00 (אין כניסה למאחרים, להביא דרכון מקורי)."
    }
   ]
  },
@@ -665,8 +671,13 @@ const ITINERARY = [
    {
     "time": "09:30–09:45",
     "tag": "חובה",
-    "html": "<strong>צ'ק-אאוט מהדירה ב-<code>Puerto de la Cruz</code> והעמסת המזוודות ברכב:</strong> נפרדים מהדירה בצפון, כל המזוודות מסודרות בתא המטען.",
-    "sub": [],
+    "html": "<strong>צ'ק-אאוט מהדירה ב-<code>Puerto de la Cruz</code> (עד <code>11:00</code>) והעמסת המזוודות ברכב:</strong> נפרדים מהדירה בצפון, כל המזוודות מסודרות בתא המטען (חניה <code>B52</code>).",
+    "sub": [
+     "<strong>צ'קליסט חובה לפני עזיבה:</strong> לעדכן את המארחים בשעת העזיבה (<code>+34 604 971 047</code>).",
+     "להשאיר את <strong>המפתח, כל הצ'יפים האלקטרוניים (כחול/אדום/שחור) ושלט החניון</strong> בתוך הדירה על השיש במטבח.",
+     "להשאיר כלים נקיים על מתקן הייבוש ולא להשאיר אוכל במקרר.",
+     "<strong>חובה:</strong> לפנות את כל האשפה מהדירה אל פחי המחזור ברחוב מול סופר <code>Hiperdino</code> (אסור להשאיר שקיות אשפה בדירה)."
+    ],
     "stops": []
    },
    {

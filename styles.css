@@ -27,6 +27,12 @@ display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap
 .kv{margin:.2rem 0;font-size:.97rem}.kv b{color:var(--tx2)}
 .lodge{border:1px solid var(--bd);border-right:4px solid var(--blue);border-radius:10px;padding:.8rem 1rem;margin-bottom:.7rem;background:rgba(0,0,0,.18)}
 .lodge h3{font-size:1.02rem;margin-bottom:.3rem}
+.status-ok{display:inline-flex;align-items:center;gap:.4rem;margin:.3rem 0;padding:.2rem .65rem;border-radius:8px;background:rgba(16,185,129,.16);border:1px solid rgba(16,185,129,.45);color:#6ee7b7;font-size:.86rem;font-weight:600}
+.lodge-guide{margin:.55rem 0 .2rem;border:1px solid var(--bd);border-radius:8px;background:rgba(255,255,255,.03);padding:.45rem .7rem}
+.lodge-guide summary{cursor:pointer;color:#93c5fd;font-size:.9rem;font-weight:600;list-style:none;display:flex;align-items:center;gap:.4rem}
+.lodge-guide summary::-webkit-details-marker{display:none}
+.lodge-guide ul{margin:.5rem 1.1rem .2rem 0;font-size:.87rem;color:var(--tx2)}
+.lodge-guide li{margin-bottom:.4rem}
 .btnrow{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.5rem}
 .btn{display:inline-flex;align-items:center;gap:.4rem;background:var(--blue);color:#fff;text-decoration:none;border:none;border-radius:8px;padding:.45rem .9rem;font-size:.95rem;cursor:pointer;font-family:inherit}
 .btn:hover{filter:brightness(1.12)}.btn.purple{background:var(--purple)}.btn.green{background:var(--green)}.btn.orange{background:var(--orange)}
