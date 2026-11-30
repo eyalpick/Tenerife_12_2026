@@ -1117,81 +1117,92 @@ const ITINERARY = [
   "num": 6,
   "weekday": "חמישי",
   "date": "10.12.2026",
-  "title": "טיול מעגלי מרהיב למערב האי מהדרום (ללא מזוודות ברכב!) – עץ הדרקון ב-<code>Icod</code>, בריכות <code>Garachico</code>, כפר <code>Masca</code>, מצוקי <code>Los Gigantes</code> ⬅ 3 שעות ספא תרמי מחומם ב-<code>Aqua Club Termal</code> בערב!",
+  "title": "<code>Masca</code> על הבוקר לפני האוטובוסים ⬅ נקודת החלטה גמישה (<code>11:15</code>: הלולאה המלאה <code>Garachico</code> + <code>Icod</code> או חלופה מקוצרת <code>Alcalá</code> + <code>Adeje</code>) ⬅ מצוקי <code>Los Gigantes</code> ⬅ 3 שעות ספא תרמי ב-<code>Aqua Club Termal</code>!",
   "intro": [
-   "<strong>הסבר אסטרטגי:</strong> מכיוון שרכבל הטיידה הוקדם ליום שלישי (<code>08.12</code>), יום חמישי מוקדש לטיול מעגלי יפהפה ונינוח למערב האי (<code>Icod</code>, <code>Garachico</code>, <code>Masca</code> ו-<code>Los Gigantes</code>) ללא מזוודות ברכב ובאור יום מלא, עם סיום מרגיע במצוקי <code>Los Gigantes</code> ונסיעה קצרה של 25 דקות בלבד ישירות אל הספא התרמי המחומם ב-<code>17:15</code>!"
+   "<strong>הסבר אסטרטגי:</strong> מתחילים מוקדם בכפר המבודד <code>Masca</code> (<code>09:30</code>) כדי להקדים את פקקי האוטובוסים ומצוקת החניה של הצהריים. ב-<strong><code>11:15</code></strong> (בתצפית <code>Mirador Cruz de Hilda</code>, כשנותרות <code>6</code> שעות עד הספא) מחליטים בזמן אמת: אם יש אנרגיה ומזג אוויר טוב – ממשיכים בלולאה המלאה מטה אל <code>Garachico</code> ו-<code>Icod</code>; אם מעדיפים יום קצר יותר (חוסך ~<code>1:15</code> ש' נהיגה) – חוזרים ל-<code>Los Gigantes</code> ומוסיפים את בריכות הבזלת של <code>Alcalá</code> והמרכז ההיסטורי העתיק של <code>Adeje</code> (<code>5</code> דק' מהספא)."
   ],
   "items": [
    {
-    "time": "08:45–09:45",
+    "time": "08:40–09:30",
     "tag": "נסיעה",
-    "html": "<strong>נסיעה צפונה מהדירה בדרום בכביש <code>TF-1</code> ו-<code>TF-82</code> (דרך <code>Santiago del Teide</code> ומנהרת <code>El Tanque</code>) אל <code>Icod de los Vinos</code>:</strong> כ-60 דקות נסיעה נוחה, חניה בסמוך לפארק עץ הדרקון.",
+    "html": "<strong>יציאה מהדירה בדרום (ללא מזוודות ברכב!) ישירות בכביש <code>TF-1</code> ו-<code>Santiago del Teide</code> אל כפר <code>Masca</code> (<code>50</code> דק').</strong>",
     "sub": [],
     "stops": []
    },
    {
-    "time": "09:45–10:30",
+    "time": "09:30–10:45",
     "tag": "מומלץ",
-    "html": "<strong>ביקור ב-<code>Icod de los Vinos</code>:</strong> עץ הדרקון הקדום <strong><code>El Drago Milenario</code></strong> (העץ הוותיק והענק ביותר בעולם מסוגו, בן כ-1,000 שנה), כיכר <code>Plaza de San Marcos</code> הציורית וטעימת ליקרים קנריים מקומיים.",
+    "html": "<strong>ביקור בוקר בכפר המבודד <code>Masca</code> לפני עומס האוטובוסים:</strong> סיור רגלי קסום בין בתי האבן ההיסטוריים, עצי הדקל והקקטוסים על רכס הסכין, חניה פנויה, צילומים פנורמיים וקפה של בוקר מול הקניון.",
     "sub": [],
     "stops": [
      1
     ]
    },
    {
-    "time": "10:30–10:45",
-    "tag": "נסיעה",
-    "html": "<strong>ירידה קצרה בכביש המפותל אל עיירת החוף ההיסטורית <code>Garachico</code> (15 דקות).</strong>",
-    "sub": [],
-    "stops": []
-   },
-   {
-    "time": "10:45–12:15",
+    "time": "10:45–11:15",
     "tag": "מומלץ",
-    "html": "<strong>סיור בעיירה הקולוניאלית <code>Garachico</code> ובריכות הלבה:</strong> העיירה ההיסטורית שנחרבה בהתפרצות געשית ב-1706 ושוקמה, מבצר האבן <code>Castillo de San Miguel</code>, בריכות הלבה השחורות הטבעיות <strong><code>El Caletón</code></strong> מול משברי האוקיינוס, וקפה / טאפאס מקומי.",
-    "sub": [],
+    "html": "<strong>תצפית הרכס הפנורמית <code>Mirador Cruz de Hilda</code> – נקודת ההחלטה הגמישה (<code>11:15</code>):</strong>",
+    "sub": [
+     "תצפית דרמטית עמוק לתוך קניון מאסקה והטרסות החקלאיות.",
+     "<strong>אפשרות א' (הלולאה המלאה צפון-מערב – מופיעה להלן ובמפה):</strong> ממשיכים מטה אל <code>Garachico</code> ו-<code>Icod</code> וחוזרים דרך מנהרת <code>El Tanque</code> ל-<code>Los Gigantes</code>.",
+     "<strong>אפשרות ב' (חלופה מקוצרת ועשירה – חוסך ~<code>1:15</code> ש' נהיגה):</strong> חוזרים מ-<code>Masca</code> ל-<code>Los Gigantes</code> (<code>11:45–14:00</code>, תצפית, מרינה וצהריים מול המצוקים) ⬅ בריכות הבזלת הטבעיות וטיילת הים של <strong><code>Alcalá</code></strong> (<code>14:15–15:15</code>, <code>10</code> דק' מ-<code>Los Gigantes</code>) ⬅ המרכז ההיסטורי העתיק של <strong><code>Adeje</code></strong> (<code>15:40–17:00</code>: <code>Calle Grande</code>, כנסיית <code>Santa Úrsula</code> מהמאה ה-<code>16</code>, כיכר ספרד ותצפית <code>Barranco del Infierno</code> – <code>5</code> דק' מהספא)."
+    ],
     "stops": [
      2
     ]
    },
    {
-    "time": "12:15–13:00",
+    "time": "11:15–11:55",
     "tag": "נסיעה",
-    "html": "<strong>עלייה בכביש המצוקים הפראי והמפורסם <code>TF-436</code> ועצירה בתצפית הרכס <code>Mirador Cruz de Hilda</code>:</strong> נסיעה נופית עוצרת נשימה במעלה רכס <code>Teno</code> ותצפית דרמטית עמוק לתוך קניון מאסקה, הטרסות החקלאיות וכפר השודדים המבודד.",
+    "html": "<strong>(לולאה מלאה) ירידה נופית מ-<code>Cruz de Hilda</code> דרך <code>El Palmar</code> ו-<code>Buenavista</code> אל <code>Garachico</code> (<code>40</code> דק').</strong>",
+    "sub": [],
+    "stops": []
+   },
+   {
+    "time": "11:55–13:15",
+    "tag": "מומלץ",
+    "html": "<strong>(לולאה מלאה) סיור בעיירה הקולוניאלית <code>Garachico</code>, בריכות הלבה <code>El Caletón</code> וארוחת צהריים / טאפאס:</strong> העיירה ההיסטורית שנחרבה בהתפרצות 1706 ושוקמה, מבצר <code>Castillo de San Miguel</code> ובריכות הלבה השחורות מול משברי האוקיינוס.",
     "sub": [],
     "stops": [
      3
     ]
    },
    {
-    "time": "13:00–14:45",
+    "time": "13:15–13:30",
+    "tag": "נסיעה",
+    "html": "<strong>(לולאה מלאה) נסיעה קצרה (<code>15</code> דק') אל <code>Icod de los Vinos</code>.</strong>",
+    "sub": [],
+    "stops": []
+   },
+   {
+    "time": "13:30–14:15",
     "tag": "מומלץ",
-    "html": "<strong>ביקור בכפר המבודד <code>Masca</code> באור יום מלא וארוחת צהריים קלה:</strong> סיור רגלי קסום בין בתי האבן ההיסטוריים, עצי הדקל והקקטוסים על רכס הסכין, צילומים פנורמיים מרהיבים ועצירה לארוחת צהריים קלה / שתייה מרעננת מול נוף הקניון.",
+    "html": "<strong>(לולאה מלאה) ביקור ב-<code>Icod de los Vinos</code>:</strong> עץ הדרקון הקדום <strong><code>El Drago Milenario</code></strong> (בן כ-1,000 שנה), כיכר <code>Plaza de San Marcos</code> וטעימת ליקרים מקומיים.",
     "sub": [],
     "stops": [
      4
     ]
    },
    {
-    "time": "14:45–15:30",
+    "time": "14:15–15:15",
     "tag": "נסיעה",
-    "html": "<strong>ירידה דרך <code>Santiago del Teide</code> אל מצוקי <code>Los Gigantes</code> (כ-40–45 דק').</strong>",
+    "html": "<strong>(לולאה מלאה) חזרה דרומה דרך מנהרת <code>El Tanque</code> (<code>TF-82</code>) אל מצוקי <code>Los Gigantes</code> (<code>55–60</code> דק').</strong>",
     "sub": [],
     "stops": []
    },
    {
-    "time": "15:30–16:45",
+    "time": "15:15–16:40",
     "tag": "מומלץ",
-    "html": "<strong>תצפית <code>Mirador Archipenque</code> על מצוקי <code>Los Gigantes</code> ושיטוט קצר במרינה:</strong> תצפית מרהיבה על קירות הבזלת האדירים בגובה 600 מטר הנופלים אנכית לאוקיינוס, וזמן קפה/גלידה נינוח מול המצוקים.",
+    "html": "<strong>תצפית <code>Mirador Archipenque</code> על מצוקי <code>Los Gigantes</code> ושיטוט קצר במרינה:</strong> תצפית מרהיבה על קירות הבזלת האדירים בגובה <code>600</code> מטר הנופלים אנכית לאוקיינוס, וזמן קפה/גלידה נינוח מול המצוקים.",
     "sub": [],
     "stops": [
      5
     ]
    },
    {
-    "time": "16:45–17:15",
+    "time": "16:40–17:15",
     "tag": "נסיעה",
-    "html": "<strong>נסיעה קצרה וישירה (25–30 דק') בכביש <code>TF-1</code> אל מתחם הספא <code>Aqua Club Termal</code> ב-<code>Costa Adeje</code>.</strong>",
+    "html": "<strong>נסיעה קצרה וישירה (<code>25–30</code> דק') בכביש <code>TF-1</code> אל מתחם הספא <code>Aqua Club Termal</code> ב-<code>Costa Adeje</code>.</strong>",
     "sub": [],
     "stops": []
    },
@@ -1202,7 +1213,7 @@ const ITINERARY = [
     "sub": [
      "<strong>פרטי הזמנה:</strong> חבילת <strong><code>VIP Thermal Circuit (Non Resident)</code></strong> לשעה <strong><code>17:30</code></strong> (התייצבות מומלצת ב-<code>17:15</code> לקבלת חלוקים ומגבות בדלפק, משך: 3 שעות / 180 דק'). מחיר: <strong><code>118.00 €</code></strong> לזוג (שולם במלואו מראש).",
      "<strong>תכולת החבילה:</strong> 3 שעות במסלול התרמי המקורה (<code>Circuito Termal</code> ב-34–36 מעלות, בריכת ציפה <code>Flotarium</code>, ג'קוזי ענק, סאונות וחמאם טורקי), 2.5 שעות שמורות במיטה באלינזית פרטית (<code>Private Balinese Bed</code>), כיבוד קל (פירות העונה או נאצ'וס עם גוואקמולי) + קאווה או מיץ טבעי, חלוקי רחצה, מגבות וכפכפים כלולים.",
-     "פינוק ושחרור שרירים מושלם אחרי יום הנסיעות המפותלות במערב האי. ביטול חינם במערכת <code>Spalopia</code> עד יום רביעי <strong><code>09.12.2026</code></strong> בשעה <strong><code>17:30</code></strong>."
+     "פינוק ושחרור שרירים מושלם אחרי יום במערב האי. ביטול חינם במערכת <code>Spalopia</code> עד יום רביעי <strong><code>09.12.2026</code></strong> בשעה <strong><code>17:30</code></strong>."
     ],
     "stops": [
      6
@@ -1218,28 +1229,41 @@ const ITINERARY = [
   ],
   "lodging": "<code>Las Americas Pool &amp; Private Patio Apartment 10</code>, <code>Playa de las Américas</code> (לילה 3 מתוך 4).",
   "iso": "2026-12-10",
-  "title_en": "West Loop from South (No Luggage): Icod Dragon Tree, Garachico, Masca, Los Gigantes & 3h Thermal Spa at Aqua Club",
+  "title_en": "Masca Early Morning (Before Tour Buses), Flexible West Loop (Garachico & Icod or Alcalá & Adeje), Los Gigantes & Aqua Club Spa",
   "stops": [
    {
     "n": 1,
-    "name": "El Drago Milenario",
-    "name_he": "פארק עץ הדרקון העתיק באיקוד",
+    "name": "Masca Village",
+    "name_he": "הכפר המבודד מסקה",
     "cat": "nature_viewpoint",
     "prio": "מומלץ",
-    "time": "09:45 - 10:30",
-    "addr": "Plaza de San Marcos, 38430 Icod de los Vinos",
-    "lat": 28.3668,
-    "lng": -16.7218,
-    "maps": "https://www.google.com/maps/search/?api=1&query=El+Drago+Milenario+Icod+de+los+Vinos",
-    "notes": "העץ העתיק והענק ביותר בעולם מסוגו (כבן 1,000 שנה) וכיכר סן מרקוס."
+    "time": "09:30 - 10:45",
+    "addr": "Masca, 38489 Buenavista del Norte",
+    "lat": 28.3054,
+    "lng": -16.8405,
+    "maps": "https://www.google.com/maps/search/?api=1&query=Masca+Tenerife",
+    "notes": "הגעה מוקדמת לפני אוטובוסי התיירים – חניה פנויה וסיור רגלי קסום בכפר השודדים ההררי."
    },
    {
     "n": 2,
+    "name": "Mirador Cruz de Hilda",
+    "name_he": "תצפית הרכס קרוז דה הילדה",
+    "cat": "nature_viewpoint",
+    "prio": "מומלץ",
+    "time": "10:45 - 11:15",
+    "addr": "TF-436, 38489 Buenavista del Norte",
+    "lat": 28.3115,
+    "lng": -16.8402,
+    "maps": "https://www.google.com/maps/search/?api=1&query=Mirador+Cruz+de+Hilda+Masca",
+    "notes": "נקודת ההחלטה הגמישה ב-11:15 (6 שעות עד הספא): המשך ללולאה המלאה (Garachico + Icod) או חזרה מקוצרת ל-Los Gigantes + Alcalá + Adeje."
+   },
+   {
+    "n": 3,
     "name": "Piscinas Naturales El Caletón & Garachico",
     "name_he": "בריכות הלבה אל קלטון ומרכז גראצ'יקו",
     "cat": "nature_viewpoint",
     "prio": "מומלץ",
-    "time": "10:45 - 12:15",
+    "time": "11:55 - 13:15",
     "addr": "Av. Marítima, 38450 Garachico",
     "lat": 28.3732,
     "lng": -16.7635,
@@ -1247,30 +1271,17 @@ const ITINERARY = [
     "notes": "בריכות הלבה השחורות שנוצרו בהתפרצות 1706, מבצר סן מיגל וטאפאס מקומי."
    },
    {
-    "n": 3,
-    "name": "Mirador Cruz de Hilda",
-    "name_he": "תצפית הרכס קרוז דה הילדה",
-    "cat": "nature_viewpoint",
-    "prio": "מומלץ",
-    "time": "12:30 - 13:00",
-    "addr": "TF-436, 38489 Buenavista del Norte",
-    "lat": 28.3115,
-    "lng": -16.8402,
-    "maps": "https://www.google.com/maps/search/?api=1&query=Mirador+Cruz+de+Hilda+Masca",
-    "notes": "תצפית דרמטית במעלה כביש המצוקים TF-436 עמוק לתוך קניון מסקה."
-   },
-   {
     "n": 4,
-    "name": "Masca Village",
-    "name_he": "הכפר המבודד מסקה",
+    "name": "El Drago Milenario",
+    "name_he": "פארק עץ הדרקון העתיק באיקוד",
     "cat": "nature_viewpoint",
     "prio": "מומלץ",
-    "time": "13:00 - 14:45",
-    "addr": "Masca, 38489 Buenavista del Norte",
-    "lat": 28.3054,
-    "lng": -16.8405,
-    "maps": "https://www.google.com/maps/search/?api=1&query=Masca+Tenerife",
-    "notes": "ביקור בכפר השודדים הציורי באור יום מלא על רכס הסכין."
+    "time": "13:30 - 14:15",
+    "addr": "Plaza de San Marcos, 38430 Icod de los Vinos",
+    "lat": 28.3668,
+    "lng": -16.7218,
+    "maps": "https://www.google.com/maps/search/?api=1&query=El+Drago+Milenario+Icod+de+los+Vinos",
+    "notes": "העץ העתיק והענק ביותר בעולם מסוגו (כבן 1,000 שנה) וכיכר סן מרקוס."
    },
    {
     "n": 5,
@@ -1278,7 +1289,7 @@ const ITINERARY = [
     "name_he": "תצפית ארצ'יפנקה על מצוקי לוס גיגאנטס בשקיעה",
     "cat": "nature_viewpoint",
     "prio": "מומלץ",
-    "time": "15:30 - 16:45",
+    "time": "15:15 - 16:40",
     "addr": "Calle Tomas Zerolo, 38683 Santiago del Teide",
     "lat": 28.2435,
     "lng": -16.8408,
