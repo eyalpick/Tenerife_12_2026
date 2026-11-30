@@ -663,10 +663,10 @@ const ITINERARY = [
   "num": 4,
   "weekday": "שלישי",
   "date": "08.12.2026",
-  "title": "חגיגות הבארוק ב-<code>La Orotava</code> ⬅ עלייה דרך <code>TF-21</code> לרכבל הר הגעש <code>Mount Teide</code> (<code>14:00</code>), <code>Roques de García</code> ופראדור ⬅ צ'ק-אין בדרום וערב ב-<code>Bianco</code>",
+  "title": "חגיגות הבארוק והתהלוכה ב-<code>La Orotava</code> ⬅ עלייה דרך <code>TF-21</code> לרכבל הר הגעש <code>Mount Teide</code> (<code>14:30</code>), <code>Roques de García</code> ופראדור ⬅ צ'ק-אין בדרום וערב ב-<code>Bianco</code>",
   "intro": [
-   "<strong>הסבר אסטרטגי:</strong> בוקר חג ה-<code>Inmaculada</code> מוקדש לשיא חגיגות הבארוק בעיירה הקולוניאלית <code>La Orotava</code> (הבלן הענק, 15 דק' מיסה, מאפה <code>Truchas</code> ויציאת התהלוכה). בשעה <strong><code>12:30</code> לכל המאוחר</strong> יוצאים ישירות מ-<code>La Orotava</code> בכביש <code>TF-21</code> המרהיב אל רכבל הר הגעש טיידה (על הציר הטבעי שבין הצפון לדרום – ללא נסיעות כפולות!), עולים ברכבל ב-<strong><code>14:00</code></strong>, ויורדים בשקיעה ישר לדירה בדרום.",
-   "<strong>פרטי הזמנת הרכבל וציוד חובה (נעול ומעודכן – ✅):</strong> כרטיסי רכבל הטיידה <strong><code>2UPU8-5EF1</code></strong> לשעה <strong><code>14:00</code></strong> (<strong>חובת התייצבות בשער העלייה ב-<code>13:40</code> – 20 דק' מראש!</strong>). <strong>ציוד חובה לשבילי הפסגה (<code>PNT 11</code> ו-<code>PNT 12</code>, תקנה <code>R0000136361</code>):</strong> מכנסיים ארוכים (לבושים או בתיק), פליז + מעיל רוח חם, כובע, כפפות ונעלי הליכה סגורות מחורצות."
+   "<strong>הסבר אסטרטגי:</strong> בוקר חג ה-<code>Inmaculada</code> מוקדש לחגיגות הבארוק והמסורת בעיירה הקולוניאלית <code>La Orotava</code> (הבלן הענק, <code>Casa de los Balcones</code>, מאפה <code>Truchas</code> ב-<code>Casa Egon</code>, הצצה למיסה ו<strong>צפייה מלאה בתהלוכה החגיגית</strong>). בשעה <strong><code>12:55</code> לכל המאוחר</strong> יוצאים ישירות מ-<code>La Orotava</code> בכביש <code>TF-21</code> המרהיב אל רכבל הר הגעש טיידה (שעה נסיעה, ללא נסיעות כפולות!), עולים ברכבל ב-<strong><code>14:30</code></strong>, צופים בשקיעה מ-<code>Narices del Teide</code> ויורדים לדירה בדרום.",
+   "<strong>פרטי הזמנת הרכבל וציוד חובה (נעול ומעודכן – ✅):</strong> כרטיסי רכבל הטיידה <strong><code>2UPU8-5EF1</code></strong> לשעה <strong><code>14:30</code></strong> (<strong>חובת התייצבות בשער העלייה ב-<code>14:10</code> – 20 דק' מראש!</strong>). <strong>ציוד חובה לשבילי הפסגה (<code>PNT 11</code> ו-<code>PNT 12</code>, תקנה <code>R0000136361</code>):</strong> מכנסיים ארוכים (לבושים או בתיק), פליז + מעיל רוח חם, כובע, כפפות ונעלי הליכה סגורות מחורצות."
   ],
   "items": [
    {
@@ -689,9 +689,9 @@ const ITINERARY = [
     "stops": []
    },
    {
-    "time": "10:00–11:30",
+    "time": "10:00–11:00",
     "tag": "מומלץ",
-    "html": "<strong>סיור רגלי ב-<code>La Orotava</code> וביקור במיצג חג המולד הענק:</strong>",
+    "html": "<strong>סיור רגלי ב-<code>La Orotava</code> וביקור במיצג חג המולד הענק (<code>60</code> דק'):</strong>",
     "sub": [
      "הגעה לכיכר העירייה (<strong><code>Plaza del Ayuntamiento</code></strong>): כניסה והתרשמות מ-<strong><code>Belén Monumental a tamaño real</code></strong> – אחד ממיצגי חג המולד הגדולים והמרשימים ביותר בספרד! כל הרחבה הופכת לכפר היסטורי ענק עם דמויות בגודל טבעי בלבוש פולקלור קנרי מסורתי, שחזור בעלי מלאכה עתיקים, תעלות מים ובתי אבן.",
      "הליכה קצרה לבית המרפסות המפורסם (<strong><code>Casa de los Balcones</code></strong>) עם מרפסות העץ הקולוניאליות המגולפות מאורן קנרי."
@@ -702,50 +702,50 @@ const ITINERARY = [
     ]
    },
    {
-    "time": "11:30–11:45",
+    "time": "11:00–11:30",
     "tag": "מומלץ",
-    "html": "<strong>כניסה ממוקדת (15 דקות) למיסה הסולמנית (<code>Solemne Eucaristía</code>) בכנסיית הבארוק:</strong> כניסה שקטה לתוך <code>Parroquia Matriz de Nuestra Señora de la Concepción</code> (יצירת המופת הבארוקית של טנריף), ספיגת ניחוח הקטורת, שירת המקהלה ונגינת העוגב, מבט בתקרת העץ המעוטרת ובפסל הבתולה המקושט בזהב ופרחים.",
-    "sub": [],
-    "stops": []
-   },
-   {
-    "time": "11:45–12:10",
-    "tag": "מומלץ",
-    "html": "<strong>קפה ומאפה <code>Truchas de Batata</code> חם ב-<code>Pastelería Casa Egon</code>:</strong> עצירה במאפייה ההיסטורית הפועלת מ-1916 לטעימת מאפה חג המולד הקנרי המסורתי הממולא בבטטה מתוקה ושקדים.",
+    "html": "<strong>קפה ומאפה <code>Truchas de Batata</code> חם ב-<code>Pastelería Casa Egon</code> (<code>Calle León, 5</code>, <code>La Orotava</code>):</strong> עצירה במאפייה ההיסטורית הפועלת מ-1916 (2–3 דק' הליכה מהכיכר) לטעימת מאפה חג המולד הקנרי המסורתי הממולא בבטטה מתוקה ושקדים.",
     "sub": [],
     "stops": [
      3
     ]
    },
    {
-    "time": "12:10–12:25",
+    "time": "11:30–11:45",
     "tag": "מומלץ",
-    "html": "<strong>צפייה ביציאת התהלוכה המסורתית (<code>Solemne Procesión</code>):</strong> צפייה ברגעי השיא שבהם פסל הבתולה נישא מתוך הכנסייה אל הרחובות הקולוניאליים המרוצפים, מלווה בתזמורת העירונית של אורוטבה. <strong>חשוב: חוזרים לחניון ויוצאים לדרך לכל המאוחר ב-<code>12:30</code>!</strong>",
+    "html": "<strong>כניסה ממוקדת (15 דקות) למיסה הסולמנית (<code>Solemne Eucaristía</code>) בכנסיית הבארוק:</strong> כניסה שקטה לתוך <code>Parroquia Matriz de Nuestra Señora de la Concepción</code> (יצירת המופת הבארוקית של טנריף), ספיגת ניחוח הקטורת, שירת המקהלה ונגינת העוגב (ולאחר מכן התמקמות נינוחה ברחוב לקראת יציאת התהלוכה).",
+    "sub": [],
+    "stops": []
+   },
+   {
+    "time": "12:15–12:50",
+    "tag": "מומלץ",
+    "html": "<strong>צפייה מלאה ורגועה בתהלוכה המסורתית (<code>Solemne Procesión</code>):</strong> צפייה ברגעי השיא שבהם פסל הבתולה נישא מתוך הכנסייה אל הרחובות הקולוניאליים המרוצפים, מלווה בתזמורת העירונית של אורוטבה ואחוות הכנסייה (מרווח נוח גם אם המיסה מתארכת!). <strong>חשוב: יוצאים מהחניון לדרך לכל המאוחר ב-<code>12:55</code>!</strong>",
     "sub": [],
     "stops": [
      4
     ]
    },
    {
-    "time": "12:30–13:30",
+    "time": "12:55–13:55",
     "tag": "נסיעה",
-    "html": "<strong>עלייה ישירה מ-<code>La Orotava</code> בכביש <code>TF-21</code> המרהיב אל חניון רכבל הטיידה:</strong> נסיעה נופית של כ-55 דקות דרך יערות האורן הקנרי, <code>Mirador de la Tarta</code>, <code>El Portillo</code> ודיונות הפומיס של <code>Minas de San José</code>.",
+    "html": "<strong>עלייה ישירה מ-<code>La Orotava</code> בכביש <code>TF-21</code> המרהיב אל חניון רכבל הטיידה (שעה שלמה, <code>58</code> דק'):</strong> נסיעה נופית דרך יערות האורן הקנרי, <code>Mirador de la Tarta</code>, <code>El Portillo</code> ודיונות הפומיס של <code>Minas de San José</code>.",
     "sub": [],
     "stops": []
    },
    {
-    "time": "13:30–14:00",
+    "time": "13:55–14:30",
     "tag": "חובה",
-    "html": "<strong>חניה בחניון הרכבל, התארגנות ציוד והתייצבות בשער ב-<code>13:40</code> בדיוק:</strong> לבישת פליז + מעיל רוח, מכנסיים ארוכים, כובע, כפפות ונעלי הליכה סגורות מחורצות, והתייצבות בשער העלייה לרכבל של <strong><code>14:00</code></strong> (20 דק' מראש).",
+    "html": "<strong>חניה בחניון הרכבל, התארגנות ציוד והתייצבות בשער ב-<code>14:10</code> בדיוק:</strong> לבישת פליז + מעיל רוח, מכנסיים ארוכים, כובע, כפפות ונעלי הליכה סגורות מחורצות, והתייצבות בשער העלייה לרכבל של <strong><code>14:30</code></strong> (<code>20</code> דק' מראש).",
     "sub": [],
     "stops": []
    },
    {
-    "time": "14:00–15:20",
+    "time": "14:30–15:50",
     "tag": "חובה",
     "html": "<strong>רכבל הר הגעש טיידה, תצפית פסגה ושביל <code>Pico Viejo</code>:</strong>",
     "sub": [
-     "עלייה ברכבל לתחנה העליונה <code>La Rambleta</code> (3,555 מטר).",
+     "עלייה ברכבל לתחנה העליונה <code>La Rambleta</code> (<code>3,555</code> מטר).",
      "תצפית פנורמית מעל העננים והליכה בשביל התצפית הפתוח <strong><code>Sendero Pico Viejo</code> (<code>PNT 12</code>)</strong> לעבר הלוע הענק של פיקו וייחו ואיי האוקיינוס."
     ],
     "stops": [
@@ -753,16 +753,16 @@ const ITINERARY = [
     ]
    },
    {
-    "time": "15:20–15:40",
+    "time": "15:50–16:10",
     "tag": "מומלץ",
-    "html": "<strong>ירידה ברכבל לתחנה התחתונה וביקור בתערוכת <code>Science and Legend</code> (20 דק').</strong>",
+    "html": "<strong>ירידה ברכבל לתחנה התחתונה וביקור בתערוכת <code>Science and Legend</code> (<code>20</code> דק').</strong>",
     "sub": [],
     "stops": []
    },
    {
-    "time": "15:40–17:00",
+    "time": "16:10–17:20",
     "tag": "מומלץ",
-    "html": "<strong>תצפית <code>Roques de García</code> וארוחה חמה / התחממות ב-<code>Parador de Las Cañadas del Teide</code>:</strong>",
+    "html": "<strong>תצפית <code>Roques de García</code> (<code>16:15–16:40</code>) ועצירת התחממות ב-<code>Parador de Las Cañadas del Teide</code> (<code>16:40–17:20</code>):</strong>",
     "sub": [
      "נסיעה קצרה של 5 דקות אל מתחם הסלעים האייקוני <code>Roques de García</code> (סלע <code>Roque Cinchado</code> ונוף הר טיידה).",
      "ישיבה בחלל החם והנעים של ה-<code>Parador</code> (מסעדה/קפיטריה) מול החלונות הפנורמיים אל הפסגה – מרק קנרי חם, גבינה צלויה בדבש דקלים או שתייה חמה אחרי הקור בפסגה."
@@ -773,23 +773,23 @@ const ITINERARY = [
     ]
    },
    {
-    "time": "17:00–17:30",
+    "time": "17:20–17:50",
     "tag": "מומלץ",
-    "html": "<strong>תצפית לועות ההתפרצות <code>Mirador de las Narices del Teide</code> מול אור הדמדומים:</strong> עצירת צילום מרהיבה על כביש <code>TF-38</code> המשקיפה על לועות ההתפרצות של 1798 ושדות הלבה השחורים לקראת השקיעה (<code>18:10</code>).",
+    "html": "<strong>תצפית לועות ההתפרצות <code>Mirador de las Narices del Teide</code> מול צבעי השקיעה:</strong> עצירת צילום מרהיבה על כביש <code>TF-38</code> המשקיפה על לועות ההתפרצות של 1798 ושדות הלבה השחורים בדיוק לקראת השקיעה (<code>18:08</code>).",
     "sub": [],
     "stops": [
      8
     ]
    },
    {
-    "time": "17:30–18:20",
+    "time": "17:50–18:35",
     "tag": "נסיעה",
-    "html": "<strong>ירידה פנורמית בכביש <code>TF-38</code> דרך שדות הלבה ויערות האורן של <code>Chío</code> אל <code>Playa de las Américas</code> בדרום האי (כ-45–50 דק').</strong>",
+    "html": "<strong>ירידה בכביש <code>TF-38</code> ו-<code>TF-1</code> דרך <code>Chío</code> אל <code>Playa de las Américas</code> בדרום האי (<code>45</code> דק').</strong>",
     "sub": [],
     "stops": []
    },
    {
-    "time": "18:20–19:15",
+    "time": "18:35–19:30",
     "tag": "חובה",
     "html": "<strong>צ'ק-אין, חניה פרטית והתארגנות בדירה בדרום (<code>Las Americas Pool &amp; Private Patio Apartment 10</code>):</strong> כתובת: <code>Avenida Antonio Dominguez, 42 Bloque 4 - 7, 38660 Playa de las Américas</code>. מס' אישור: <code>5739.209.307</code>. חניה פרטית שמורה ב-<code>12 €</code> ליום, פריקת מזוודות והתארגנות בדירה הממוזגת עם הפטיו הפרטי.",
     "sub": [],
@@ -798,7 +798,7 @@ const ITINERARY = [
     ]
    },
    {
-    "time": "19:15–21:30",
+    "time": "19:30–21:30",
     "tag": "מומלץ",
     "html": "<strong>סיור ערב ראשון בטיילת הדרום, הצטיידות בסופרמרקט וארוחת ערב איטלקית ב-<code>Bianco Restaurant</code>:</strong>",
     "sub": [
@@ -813,7 +813,7 @@ const ITINERARY = [
   ],
   "lodging": "<code>Las Americas Pool &amp; Private Patio Apartment 10</code>, <code>Playa de las Américas</code> (לילה 1 מתוך 4 בדרום).",
   "iso": "2026-12-08",
-  "title_en": "La Orotava Baroque Festivities, Mount Teide Cable Car (14:00), Roques de García & Parador to South",
+  "title_en": "La Orotava Baroque Festivities & Procession, Mount Teide Cable Car (14:30), Roques de García & Parador to South",
   "stops": [
    {
     "n": 1,
@@ -821,7 +821,7 @@ const ITINERARY = [
     "name_he": "כיכר העירייה ומיצג חג המולד הענק באורוטבה",
     "cat": "attraction_must",
     "prio": "מומלץ",
-    "time": "10:00 - 11:30",
+    "time": "10:00 - 11:00",
     "addr": "Plaza del Ayuntamiento, 38300 La Orotava",
     "lat": 28.3898,
     "lng": -16.5244,
@@ -834,7 +834,7 @@ const ITINERARY = [
     "name_he": "בית המרפסות ההיסטורי",
     "cat": "culture_city",
     "prio": "מומלץ",
-    "time": "11:00 - 11:30",
+    "time": "10:30 - 11:00",
     "addr": "Calle San Francisco, 3, 38300 La Orotava",
     "lat": 28.3905,
     "lng": -16.5255,
@@ -847,7 +847,7 @@ const ITINERARY = [
     "name_he": "קונדיטוריית קאזה אגון מ-1916",
     "cat": "restaurant",
     "prio": "מומלץ",
-    "time": "11:45 - 12:10",
+    "time": "11:00 - 11:30",
     "addr": "Calle León, 5, 38300 La Orotava",
     "lat": 28.3908,
     "lng": -16.5238,
@@ -860,12 +860,12 @@ const ITINERARY = [
     "name_he": "כנסיית הבארוק ויציאת התהלוכה החגיגית",
     "cat": "attraction_must",
     "prio": "מומלץ",
-    "time": "12:10 - 12:25",
+    "time": "12:15 - 12:50",
     "addr": "Calle Tomás Pérez, 38300 La Orotava",
     "lat": 28.3888,
     "lng": -16.5235,
     "maps": "https://www.google.com/maps/search/?api=1&query=Parroquia+de+la+Concepcion+La+Orotava",
-    "notes": "צפייה ביציאת התהלוכה המסורתית לרחוב. חשוב: יציאה מהחניון לטיידה לכל המאוחר ב-12:30!"
+    "notes": "צפייה מלאה ורגועה בתהלוכת החג המסורתית. חשוב: יציאה מהחניון לטיידה לכל המאוחר ב-12:55!"
    },
    {
     "n": 5,
@@ -873,12 +873,12 @@ const ITINERARY = [
     "name_he": "רכבל הר הגעש טיידה",
     "cat": "attraction_must",
     "prio": "חובה",
-    "time": "13:40 - 15:40",
+    "time": "14:10 - 16:10",
     "addr": "TF-21, km 40.2, 38300 Teide National Park",
     "lat": 28.2547,
     "lng": -16.6258,
     "maps": "https://www.google.com/maps/place/Teide+Cable+Car/data=!4m7!3m6!1s0xc6a8386feaf6b95:0x8a90b97491150633!8m2!3d28.2544624!4d-16.6258129!16s%2Fg%2F120jfbpd!19sChIJlWuv_oaDagwRMwYVkXS5kIo",
-    "notes": "כרטיסים 2UPU8-5EF1 (-20574, -50552) לשעה 14:00 (חובת התייצבות בשער ב-13:40!). ציוד חובה לשבילים (תקנה R0000136361): מכנסיים ארוכים, פליז/בגד חם ונעלי הליכה סגורות מחורצות. כולל תצפית La Rambleta, שביל Pico Viejo (PNT 12) ותערוכת Science and Legend."
+    "notes": "כרטיסים 2UPU8-5EF1 (-20574, -50552) לשעה 14:30 (חובת התייצבות בשער ב-14:10!). ציוד חובה לשבילים (תקנה R0000136361): מכנסיים ארוכים, פליז/בגד חם ונעלי הליכה סגורות מחורצות. כולל תצפית La Rambleta, שביל Pico Viejo (PNT 12) ותערוכת Science and Legend."
    },
    {
     "n": 6,
@@ -886,7 +886,7 @@ const ITINERARY = [
     "name_he": "סלעי רוקס דה גרסיה ותצפית לוס אסולחוס",
     "cat": "nature_viewpoint",
     "prio": "מומלץ",
-    "time": "15:40 - 16:15",
+    "time": "16:15 - 16:40",
     "addr": "TF-21, 38300 Teide National Park",
     "lat": 28.2235,
     "lng": -16.6308,
@@ -899,7 +899,7 @@ const ITINERARY = [
     "name_he": "מסעדת פראדור דה לאס קניאדס דל טיידה",
     "cat": "restaurant",
     "prio": "מומלץ",
-    "time": "16:15 - 17:00",
+    "time": "16:40 - 17:20",
     "addr": "TF-21, km 41.5, 38300 Teide National Park",
     "lat": 28.2248,
     "lng": -16.6262,
@@ -912,7 +912,7 @@ const ITINERARY = [
     "name_he": "תצפית נריסס דל טיידה בכביש TF-38",
     "cat": "nature_viewpoint",
     "prio": "מומלץ",
-    "time": "17:00 - 17:30",
+    "time": "17:20 - 17:50",
     "addr": "TF-38, 38680 Santiago del Teide",
     "lat": 28.2438,
     "lng": -16.7025,
@@ -925,7 +925,7 @@ const ITINERARY = [
     "name_he": "דירת דרום - פלאיה דה לאס אמריקאס",
     "cat": "lodging",
     "prio": "חובה",
-    "time": "18:20 - 19:15",
+    "time": "18:35 - 19:30",
     "addr": "Avenida Antonio Dominguez, 42 Bloque 4 - 7, 38660 Playa de las Américas",
     "lat": 28.0566,
     "lng": -16.7252,
@@ -938,7 +938,7 @@ const ITINERARY = [
     "name_he": "מסעדת ביאנקו במרכז ספארי",
     "cat": "restaurant",
     "prio": "מומלץ",
-    "time": "19:15 - 21:30",
+    "time": "19:30 - 21:30",
     "addr": "Centro Comercial Safari, Av. Las Américas, 38660 Playa de las Américas",
     "lat": 28.0545,
     "lng": -16.7288,
