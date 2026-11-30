@@ -48,9 +48,9 @@ const ACTIVITIES = [
   { days: [5], icon: "fa-ship", title: "שייט לווייתנים ודולפינים – Travelin' Lady", ref: "GYGKBF3FWKXR (GetYourGuide)",
     when: "רביעי 09.12 – יציאה 09:00 (עד 10:30)", meet: "התייצבות ברציף הדייגים ב-Los Cristianos ב-08:30: הפס הכחול על הרצפה → שער ירוק → קיוסק מס׳ 2",
     price: "59.80 € לזוג (חיוב 06.12, ביטול חינם עד 08.12 09:00)", maps: "https://www.google.com/maps/place/Travelin+Lady+Tenerife/@28.0494058,-16.7190012,17z/data=!3m1!4b1!4m6!3m5!1s0xc6a982b7e0d010b:0x9de9fa43718cf7f!8m2!3d28.0494058!4d-16.7190012!16s%2Fg%2F11cn3pn7s8" },
-  { days: [6], icon: "fa-cable-car", title: "רכבל הר הגעש טיידה – Teide Cable Car", ref: "2UPU8-5EF1 (כרטיסים: -20574, -50552)",
-    when: "חמישי 10.12 – עלייה 12:10", meet: "להיות בשער העלייה ב-11:50 (20 דק׳ מראש). פליז + מעיל רוח, כובע, כפפות, נעלי הליכה סגורות.",
-    price: "86.00 € לזוג – כולל תערוכת Science and Legend. שינוי/ביטול חינם עד 09.12 18:00 ב-volcanoteide.com", maps: "https://www.google.com/maps/place/Teide+Cable+Car/data=!4m7!3m6!1s0xc6a8386feaf6b95:0x8a90b97491150633!8m2!3d28.2544624!4d-16.6258129!16s%2Fg%2F120jfbpd!19sChIJlWuv_oaDagwRMwYVkXS5kIo" },
+  { days: [4], icon: "fa-cable-car", title: "רכבל הר הגעש טיידה – Teide Cable Car", ref: "2UPU8-5EF1 (כרטיסים: -20574, -50552)",
+    when: "שלישי 08.12 – עלייה 14:00", meet: "להיות בשער העלייה ב-13:40 (20 דק׳ מראש). חובה לשבילים (תקנה R0000136361): מכנסיים ארוכים, פליז + מעיל רוח, כובע, כפפות ונעלי הליכה סגורות מחורצות.",
+    price: "86.00 € לזוג – כולל תערוכת Science and Legend. שינוי/ביטול חינם עד 07.12 18:00 ב-volcanoteide.com", maps: "https://www.google.com/maps/place/Teide+Cable+Car/data=!4m7!3m6!1s0xc6a8386feaf6b95:0x8a90b97491150633!8m2!3d28.2544624!4d-16.6258129!16s%2Fg%2F120jfbpd!19sChIJlWuv_oaDagwRMwYVkXS5kIo" },
   { days: [6], icon: "fa-spa", title: "ספא תרמי – Aqua Club Termal", ref: "Spalopia – VIP Thermal Circuit (Non Resident)",
     when: "חמישי 10.12 – 17:30 עד 20:30", meet: "התייצבות מומלצת 17:15 לקבלת חלוקים. Calle Galicia 6, Torviscas Alto, Costa Adeje. טל׳ +34 922 71 65 55",
     price: "118.00 € לזוג – שולם במלואו. ביטול חינם עד 09.12 17:30", maps: "https://www.google.com/maps/place/Aqua+Club+Termal/data=!4m7!3m6!1s0xc6a9757edc1db5f:0x76319601aebf444d!8m2!3d28.0873003!4d-16.7245736!16s%2Fg%2F1thmgn2w!19sChIJX9vB7VeXagwRTUS_rgGWMXY" },
@@ -69,7 +69,9 @@ const DOCS = [
   { file: "Apartamento con vistas al jardín.pdf", title: "אישור דירת צפון", icon: "fa-bed", public: false },
   { file: "Las Americas Pool & Private Patio 10.pdf", title: "אישור דירת דרום", icon: "fa-bed", public: false },
   { file: "Travelin Lady Eco Yacht Whale Dolphin Safari.pdf", title: "שובר שייט Travelin' Lady", icon: "fa-ship", public: false },
-  { file: "Mount Teide Cable Car.pdf", title: "כרטיסי רכבל טיידה", icon: "fa-cable-car", public: false },
+  { file: "Mount Teide Cable Car.pdf", title: "כרטיסי רכבל טיידה (מקורי)", icon: "fa-cable-car", public: false },
+  { file: "Mount Teide Cable Car 2UPU8-5EF1.pdf", title: "כרטיסי רכבל טיידה מעודכנים (08.12 14:00)", icon: "fa-cable-car", public: false },
+  { file: "כרטיסים מופע גוספל.pdf", title: "כרטיסי מופע גוספל (Teatro Leal)", icon: "fa-music", public: false },
   { file: "Spalopia SPA.pdf", title: "אישור ספא Aqua Club Termal", icon: "fa-spa", public: false },
   { file: "צלילה.pdf", title: "אישור צלילות", icon: "fa-person-swimming", public: false },
   { file: "צלילה1.pdf", title: "אישור צלילות (2)", icon: "fa-person-swimming", public: false },
@@ -78,6 +80,6 @@ const DOCS = [
 ];
 
 const DAY_IMAGES = {
-  5: { file: "travelin_lady_meeting_point.jpg", cap: "נקודת המפגש לשייט בנמל Los Cristianos – שער ירוק, פס כחול על הרצפה ברציף הדייגים" },
-  6: { file: "teide_clothing_recommendations.png", cap: "הנחיות לבוש לטיידה – למירי" }
+  4: { file: "teide_clothing_recommendations.png", cap: "הנחיות לבוש לטיידה – למירי" },
+  5: { file: "travelin_lady_meeting_point.jpg", cap: "נקודת המפגש לשייט בנמל Los Cristianos – שער ירוק, פס כחול על הרצפה ברציף הדייגים" }
 };

@@ -663,15 +663,16 @@ const ITINERARY = [
   "num": 4,
   "weekday": "שלישי",
   "date": "08.12.2026",
-  "title": "חגיגות הבארוק ב-<code>La Orotava</code> ⬅ עץ הדרקון ב-<code>Icod</code>, בריכות <code>Garachico</code>, כפר <code>Masca</code> באור יום מלא ומצוקי <code>Los Gigantes</code> בשקיעה ⬅ דרום!",
+  "title": "חגיגות הבארוק ב-<code>La Orotava</code> ⬅ עלייה דרך <code>TF-21</code> לרכבל הר הגעש <code>Mount Teide</code> (<code>14:00</code>), <code>Roques de García</code> ופראדור ⬅ צ'ק-אין בדרום וערב ב-<code>Bianco</code>",
   "intro": [
-   "<strong>הסבר אסטרטגי:</strong> בוקר חג ה-<code>Inmaculada</code> מוקדש לשיא חגיגות הבארוק בעיירה הקולוניאלית המפוארת ביותר באיים: הבלן המונומנטלי הענק בכיכר העירייה, 15 דקות ספיגת אווירת קודש במיסה הסולמנית בכנסיית הבארוק (מקהלה ועוגב), מאפה טרוצ'ס חם ב-<code>Casa Egon</code> וצפייה ביציאת התהלוכה המסורתית לרחוב. ב-<code>12:45</code> ממשיכים מערבה ומשלימים באור יום מלא את עץ הדרקון, גרצ'יקו, כביש המצוקים <code>TF-436</code>, כפר מאסקה באור יום מלא ושקיעה בלוס חיגנטס בדרך לדרום!"
+   "<strong>הסבר אסטרטגי:</strong> בוקר חג ה-<code>Inmaculada</code> מוקדש לשיא חגיגות הבארוק בעיירה הקולוניאלית <code>La Orotava</code> (הבלן הענק, 15 דק' מיסה, מאפה <code>Truchas</code> ויציאת התהלוכה). בשעה <strong><code>12:30</code> לכל המאוחר</strong> יוצאים ישירות מ-<code>La Orotava</code> בכביש <code>TF-21</code> המרהיב אל רכבל הר הגעש טיידה (על הציר הטבעי שבין הצפון לדרום – ללא נסיעות כפולות!), עולים ברכבל ב-<strong><code>14:00</code></strong>, ויורדים בשקיעה ישר לדירה בדרום.",
+   "<strong>פרטי הזמנת הרכבל וציוד חובה (נעול ומעודכן – ✅):</strong> כרטיסי רכבל הטיידה <strong><code>2UPU8-5EF1</code></strong> לשעה <strong><code>14:00</code></strong> (<strong>חובת התייצבות בשער העלייה ב-<code>13:40</code> – 20 דק' מראש!</strong>). <strong>ציוד חובה לשבילי הפסגה (<code>PNT 11</code> ו-<code>PNT 12</code>, תקנה <code>R0000136361</code>):</strong> מכנסיים ארוכים (לבושים או בתיק), פליז + מעיל רוח חם, כובע, כפפות ונעלי הליכה סגורות מחורצות."
   ],
   "items": [
    {
     "time": "09:30–09:45",
     "tag": "חובה",
-    "html": "<strong>צ'ק-אאוט מהדירה ב-<code>Puerto de la Cruz</code> (עד <code>11:00</code>) והעמסת המזוודות ברכב:</strong> נפרדים מהדירה בצפון, כל המזוודות מסודרות בתא המטען (חניה <code>B52</code>).",
+    "html": "<strong>צ'ק-אאוט מהדירה ב-<code>Puerto de la Cruz</code> (עד <code>11:00</code>) והעמסת המזוודות ברכב:</strong> נפרדים מהדירה בצפון, כל המזוודות מסודרות ונעולות בתא המטען (חניה <code>B52</code>, ללא פריטים גלויים במושבים). מכינים בשקית נגישה את הבגדים החמים, המכנסיים הארוכים ונעלי ההליכה הסגורות לטיידה.",
     "sub": [
      "<strong>צ'קליסט חובה לפני עזיבה:</strong> לעדכן את המארחים בשעת העזיבה (<code>+34 604 971 047</code>).",
      "להשאיר את <strong>המפתח, כל הצ'יפים האלקטרוניים (כחול/אדום/שחור) ושלט החניון</strong> בתוך הדירה על השיש במטבח.",
@@ -708,7 +709,7 @@ const ITINERARY = [
     "stops": []
    },
    {
-    "time": "11:45–12:15",
+    "time": "11:45–12:10",
     "tag": "מומלץ",
     "html": "<strong>קפה ומאפה <code>Truchas de Batata</code> חם ב-<code>Pastelería Casa Egon</code>:</strong> עצירה במאפייה ההיסטורית הפועלת מ-1916 לטעימת מאפה חג המולד הקנרי המסורתי הממולא בבטטה מתוקה ושקדים.",
     "sub": [],
@@ -717,98 +718,87 @@ const ITINERARY = [
     ]
    },
    {
-    "time": "12:15–12:45",
+    "time": "12:10–12:25",
     "tag": "מומלץ",
-    "html": "<strong>צפייה ביציאת התהלוכה המסורתית (<code>Solemne Procesión</code>):</strong> צפייה ברגעי השיא שבהם פסל הבתולה נישא מתוך הכנסייה אל הרחובות הקולוניאליים המרוצפים, מלווה בתזמורת העירונית של אורוטבה, אחוות הכנסייה בלבוש מסורתי והתרגשות התושבים.",
+    "html": "<strong>צפייה ביציאת התהלוכה המסורתית (<code>Solemne Procesión</code>):</strong> צפייה ברגעי השיא שבהם פסל הבתולה נישא מתוך הכנסייה אל הרחובות הקולוניאליים המרוצפים, מלווה בתזמורת העירונית של אורוטבה. <strong>חשוב: חוזרים לחניון ויוצאים לדרך לכל המאוחר ב-<code>12:30</code>!</strong>",
     "sub": [],
     "stops": [
      4
     ]
    },
    {
-    "time": "12:45–13:30",
+    "time": "12:30–13:30",
     "tag": "נסיעה",
-    "html": "<strong>נסיעה מערבה בכביש <code>TF-5</code> אל עבר <code>Icod de los Vinos</code>:</strong> נסיעה נופית וחלקה לאורך החוף הצפוני-מערבי, חניה בסמוך לפארק עץ הדרקון.",
+    "html": "<strong>עלייה ישירה מ-<code>La Orotava</code> בכביש <code>TF-21</code> המרהיב אל חניון רכבל הטיידה:</strong> נסיעה נופית של כ-55 דקות דרך יערות האורן הקנרי, <code>Mirador de la Tarta</code>, <code>El Portillo</code> ודיונות הפומיס של <code>Minas de San José</code>.",
     "sub": [],
     "stops": []
    },
    {
-    "time": "13:30–14:15",
-    "tag": "מומלץ",
-    "html": "<strong>ביקור ב-<code>Icod de los Vinos</code>:</strong> עץ הדרקון הקדום <strong><code>El Drago Milenario</code></strong> (העץ הוותיק והענק ביותר בעולם מסוגו, בן כ-1,000 שנה), כיכר <code>Plaza de San Marcos</code> הציורית וטעימת ליקרים קנריים מקומיים.",
+    "time": "13:30–14:00",
+    "tag": "חובה",
+    "html": "<strong>חניה בחניון הרכבל, התארגנות ציוד והתייצבות בשער ב-<code>13:40</code> בדיוק:</strong> לבישת פליז + מעיל רוח, מכנסיים ארוכים, כובע, כפפות ונעלי הליכה סגורות מחורצות, והתייצבות בשער העלייה לרכבל של <strong><code>14:00</code></strong> (20 דק' מראש).",
     "sub": [],
+    "stops": []
+   },
+   {
+    "time": "14:00–15:20",
+    "tag": "חובה",
+    "html": "<strong>רכבל הר הגעש טיידה, תצפית פסגה ושביל <code>Pico Viejo</code>:</strong>",
+    "sub": [
+     "עלייה ברכבל לתחנה העליונה <code>La Rambleta</code> (3,555 מטר).",
+     "תצפית פנורמית מעל העננים והליכה בשביל התצפית הפתוח <strong><code>Sendero Pico Viejo</code> (<code>PNT 12</code>)</strong> לעבר הלוע הענק של פיקו וייחו ואיי האוקיינוס."
+    ],
     "stops": [
      5
     ]
    },
    {
-    "time": "14:15–14:30",
-    "tag": "נסיעה",
-    "html": "<strong>ירידה קצרה בכביש המפותל אל עיירת החוף ההיסטורית <code>Garachico</code> (15 דקות).</strong>",
+    "time": "15:20–15:40",
+    "tag": "מומלץ",
+    "html": "<strong>ירידה ברכבל לתחנה התחתונה וביקור בתערוכת <code>Science and Legend</code> (20 דק').</strong>",
     "sub": [],
     "stops": []
    },
    {
-    "time": "14:30–15:30",
+    "time": "15:40–17:00",
     "tag": "מומלץ",
-    "html": "<strong>סיור בעיירה הקולוניאלית <code>Garachico</code> ובריכות הלבה:</strong> העיירה ההיסטורית שנחרבה בהתפרצות געשית ב-1706 ושוקמה, מבצר האבן <code>Castillo de San Miguel</code>, בריכות הלבה השחורות הטבעיות <strong><code>El Caletón</code></strong> מול משברי האוקיינוס, וארוחת טאפאס מקומית ודגים טריים.",
-    "sub": [],
+    "html": "<strong>תצפית <code>Roques de García</code> וארוחה חמה / התחממות ב-<code>Parador de Las Cañadas del Teide</code>:</strong>",
+    "sub": [
+     "נסיעה קצרה של 5 דקות אל מתחם הסלעים האייקוני <code>Roques de García</code> (סלע <code>Roque Cinchado</code> ונוף הר טיידה).",
+     "ישיבה בחלל החם והנעים של ה-<code>Parador</code> (מסעדה/קפיטריה) מול החלונות הפנורמיים אל הפסגה – מרק קנרי חם, גבינה צלויה בדבש דקלים או שתייה חמה אחרי הקור בפסגה."
+    ],
     "stops": [
-     6
-    ]
-   },
-   {
-    "time": "15:30–16:15",
-    "tag": "נסיעה",
-    "html": "<strong>עלייה בכביש המצוקים הפראי והמפורסם <code>TF-436</code> אל עבר מאסקה באור יום מלא:</strong> נסיעה נופית עוצרת נשימה במעלה רכס <code>Teno</code>, פיתולים מרשימים בין קירות בזלת תלולים ונופי אוקיינוס מגבוה.",
-    "sub": [],
-    "stops": []
-   },
-   {
-    "time": "16:15–16:45",
-    "tag": "מומלץ",
-    "html": "<strong>תצפית הרכס הפנורמית <code>Mirador Cruz de Hilda</code>:</strong> נקודת תצפית דרמטית במיוחד הצופה עמוק לתוך קניון מאסקה, הטרסות החקלאיות וכפר השודדים המבודד.",
-    "sub": [],
-    "stops": [
+     6,
      7
     ]
    },
    {
-    "time": "16:45–17:30",
+    "time": "17:00–17:30",
     "tag": "מומלץ",
-    "html": "<strong>ביקור בכפר המבודד <code>Masca</code> באור יום מלא!:</strong> סיור רגלי קסום בין בתי האבן ההיסטוריים, עצי הדקל והקקטוסים על רכס הסכין, צילומים פנורמיים מרהיבים וכוס קפה/מיץ מקומי (השקיעה ב-<code>18:10</code>, כך שכל הביקור בכפר מתרחש באור יום מלא!).",
+    "html": "<strong>תצפית לועות ההתפרצות <code>Mirador de las Narices del Teide</code> מול אור הדמדומים:</strong> עצירת צילום מרהיבה על כביש <code>TF-38</code> המשקיפה על לועות ההתפרצות של 1798 ושדות הלבה השחורים לקראת השקיעה (<code>18:10</code>).",
     "sub": [],
     "stops": [
      8
     ]
    },
    {
-    "time": "17:30–18:15",
-    "tag": "מומלץ",
-    "html": "<strong>ירידה דרך <code>Santiago del Teide</code> ותצפית <code>Mirador Archipenque</code> על מצוקי <code>Los Gigantes</code> בשקיעה:</strong> תצפית מרהיבה על קירות הבזלת האדירים בגובה 600 מטר הנופלים אנכית לאוקיינוס, הנצבעים בזהב ובאדום בשעת השקיעה (<code>18:10</code>).",
+    "time": "17:30–18:20",
+    "tag": "נסיעה",
+    "html": "<strong>ירידה פנורמית בכביש <code>TF-38</code> דרך שדות הלבה ויערות האורן של <code>Chío</code> אל <code>Playa de las Américas</code> בדרום האי (כ-45–50 דק').</strong>",
+    "sub": [],
+    "stops": []
+   },
+   {
+    "time": "18:20–19:15",
+    "tag": "חובה",
+    "html": "<strong>צ'ק-אין, חניה פרטית והתארגנות בדירה בדרום (<code>Las Americas Pool &amp; Private Patio Apartment 10</code>):</strong> כתובת: <code>Avenida Antonio Dominguez, 42 Bloque 4 - 7, 38660 Playa de las Américas</code>. מס' אישור: <code>5739.209.307</code>. חניה פרטית שמורה ב-<code>12 €</code> ליום, פריקת מזוודות והתארגנות בדירה הממוזגת עם הפטיו הפרטי.",
     "sub": [],
     "stops": [
      9
     ]
    },
    {
-    "time": "18:15–19:00",
-    "tag": "נסיעה",
-    "html": "<strong>נסיעה חלקה באוטוסטרדה <code>TF-1</code> אל <code>Playa de las Américas</code> בדרום האי:</strong> כ-30 ק\"מ, נסיעה מהירה ונוחה.",
-    "sub": [],
-    "stops": []
-   },
-   {
-    "time": "19:00–19:45",
-    "tag": "חובה",
-    "html": "<strong>צ'ק-אין, חניה פרטית והתארגנות בדירה בדרום (<code>Las Americas Pool &amp; Private Patio Apartment 10</code>):</strong> כתובת: <code>Avenida Antonio Dominguez, 42 Bloque 4 - 7, 38660 Playa de las Américas</code>. מס' אישור: <code>5739.209.307</code>. חניה פרטית שמורה ב-<code>12 €</code> ליום, פריקת מזוודות והתארגנות בדירה הממוזגת עם הפטיו הפרטי.",
-    "sub": [],
-    "stops": [
-     10
-    ]
-   },
-   {
-    "time": "19:45–21:30",
+    "time": "19:15–21:30",
     "tag": "מומלץ",
     "html": "<strong>סיור ערב ראשון בטיילת הדרום, הצטיידות בסופרמרקט וארוחת ערב איטלקית ב-<code>Bianco Restaurant</code>:</strong>",
     "sub": [
@@ -817,13 +807,13 @@ const ITINERARY = [
      "<strong>התאמה קולינרית מושלמת:</strong> למירי מבחר עשיר של פיצות מובחרות מתנור עצים, פסטות טריות, ריזוטו, דגים כשרים וסלטים עשירים; לאיל מגוון מנות איטלקיות, בשרים, קינוחים וקוקטיילים מעולים."
     ],
     "stops": [
-     11
+     10
     ]
    }
   ],
   "lodging": "<code>Las Americas Pool &amp; Private Patio Apartment 10</code>, <code>Playa de las Américas</code> (לילה 1 מתוך 4 בדרום).",
   "iso": "2026-12-08",
-  "title_en": "La Orotava Baroque Festivities, Dragon Tree, Garachico, Masca & Los Gigantes Sunset to South",
+  "title_en": "La Orotava Baroque Festivities, Mount Teide Cable Car (14:00), Roques de García & Parador to South",
   "stops": [
    {
     "n": 1,
@@ -857,7 +847,7 @@ const ITINERARY = [
     "name_he": "קונדיטוריית קאזה אגון מ-1916",
     "cat": "restaurant",
     "prio": "מומלץ",
-    "time": "11:45 - 12:15",
+    "time": "11:45 - 12:10",
     "addr": "Calle León, 5, 38300 La Orotava",
     "lat": 28.3908,
     "lng": -16.5238,
@@ -870,85 +860,72 @@ const ITINERARY = [
     "name_he": "כנסיית הבארוק ויציאת התהלוכה החגיגית",
     "cat": "attraction_must",
     "prio": "מומלץ",
-    "time": "12:15 - 12:45",
+    "time": "12:10 - 12:25",
     "addr": "Calle Tomás Pérez, 38300 La Orotava",
     "lat": 28.3888,
     "lng": -16.5235,
     "maps": "https://www.google.com/maps/search/?api=1&query=Parroquia+de+la+Concepcion+La+Orotava",
-    "notes": "צפייה ביציאת התהלוכה המסורתית בליווי התזמורת העירונית ואחוות הכנסייה."
+    "notes": "צפייה ביציאת התהלוכה המסורתית לרחוב. חשוב: יציאה מהחניון לטיידה לכל המאוחר ב-12:30!"
    },
    {
     "n": 5,
-    "name": "El Drago Milenario",
-    "name_he": "פארק עץ הדרקון העתיק באיקוד",
-    "cat": "nature_viewpoint",
-    "prio": "מומלץ",
-    "time": "13:30 - 14:15",
-    "addr": "Plaza de San Marcos, 38430 Icod de los Vinos",
-    "lat": 28.3668,
-    "lng": -16.7218,
-    "maps": "https://www.google.com/maps/search/?api=1&query=El+Drago+Milenario+Icod+de+los+Vinos",
-    "notes": "העץ העתיק והענק ביותר בעולם מסוגו (כבן 1,000 שנה) וכיכר סן מרקוס."
+    "name": "Teleférico del Teide",
+    "name_he": "רכבל הר הגעש טיידה",
+    "cat": "attraction_must",
+    "prio": "חובה",
+    "time": "13:40 - 15:40",
+    "addr": "TF-21, km 40.2, 38300 Teide National Park",
+    "lat": 28.2547,
+    "lng": -16.6258,
+    "maps": "https://www.google.com/maps/place/Teide+Cable+Car/data=!4m7!3m6!1s0xc6a8386feaf6b95:0x8a90b97491150633!8m2!3d28.2544624!4d-16.6258129!16s%2Fg%2F120jfbpd!19sChIJlWuv_oaDagwRMwYVkXS5kIo",
+    "notes": "כרטיסים 2UPU8-5EF1 (-20574, -50552) לשעה 14:00 (חובת התייצבות בשער ב-13:40!). ציוד חובה לשבילים (תקנה R0000136361): מכנסיים ארוכים, פליז/בגד חם ונעלי הליכה סגורות מחורצות. כולל תצפית La Rambleta, שביל Pico Viejo (PNT 12) ותערוכת Science and Legend."
    },
    {
     "n": 6,
-    "name": "Piscinas Naturales El Caletón & Garachico",
-    "name_he": "בריכות הלבה אל קלטון ומרכז גראצ'יקו",
+    "name": "Roques de García & Mirador Los Azulejos",
+    "name_he": "סלעי רוקס דה גרסיה ותצפית לוס אסולחוס",
     "cat": "nature_viewpoint",
     "prio": "מומלץ",
-    "time": "14:30 - 15:30",
-    "addr": "Av. Marítima, 38450 Garachico",
-    "lat": 28.3732,
-    "lng": -16.7635,
-    "maps": "https://www.google.com/maps/search/?api=1&query=Piscinas+Naturales+El+Caleton+Garachico",
-    "notes": "בריכות הלבה השחורות שנוצרו בהתפרצות 1706, מבצר סן מיגל וטאפאס מקומי."
+    "time": "15:40 - 16:15",
+    "addr": "TF-21, 38300 Teide National Park",
+    "lat": 28.2235,
+    "lng": -16.6308,
+    "maps": "https://www.google.com/maps/place/Roques+de+Garc%C3%ADa/data=!4m7!3m6!1s0xc6a8516dbd16569:0x640da7f77e75f85e!8m2!3d28.2242148!4d-16.6321404!16s%2Fg%2F11txfbm6vx!19sChIJaWXR2xaFagwRXvh1fvenDWQ",
+    "notes": "סלע Roque Cinchado המפורסם, מצוקי בזלת רב-גוניים ונוף הר טיידה."
    },
    {
     "n": 7,
-    "name": "Mirador Cruz de Hilda",
-    "name_he": "תצפית הרכס קרוז דה הילדה",
-    "cat": "nature_viewpoint",
+    "name": "Parador de Las Cañadas del Teide",
+    "name_he": "מסעדת פראדור דה לאס קניאדס דל טיידה",
+    "cat": "restaurant",
     "prio": "מומלץ",
-    "time": "16:15 - 16:45",
-    "addr": "TF-436, 38489 Buenavista del Norte",
-    "lat": 28.3115,
-    "lng": -16.8402,
-    "maps": "https://www.google.com/maps/search/?api=1&query=Mirador+Cruz+de+Hilda+Masca",
-    "notes": "תצפית דרמטית במעלה כביש המצוקים TF-436 עמוק לתוך קניון מסקה."
+    "time": "16:15 - 17:00",
+    "addr": "TF-21, km 41.5, 38300 Teide National Park",
+    "lat": 28.2248,
+    "lng": -16.6262,
+    "maps": "https://www.google.com/maps/search/?api=1&query=Parador+de+Las+Canadas+del+Teide",
+    "notes": "ארוחת צהריים חמה ומפנקת בחלל חם עם חלונות ענק מול הטיידה, מרק חם, גבינה צלויה ודגים."
    },
    {
     "n": 8,
-    "name": "Masca Village",
-    "name_he": "הכפר המבודד מסקה",
+    "name": "Mirador de las Narices del Teide",
+    "name_he": "תצפית נריסס דל טיידה בכביש TF-38",
     "cat": "nature_viewpoint",
     "prio": "מומלץ",
-    "time": "16:45 - 17:30",
-    "addr": "Masca, 38489 Buenavista del Norte",
-    "lat": 28.3054,
-    "lng": -16.8405,
-    "maps": "https://www.google.com/maps/search/?api=1&query=Masca+Tenerife",
-    "notes": "ביקור בכפר השודדים הציורי באור יום מלא על רכס הסכין."
+    "time": "17:00 - 17:30",
+    "addr": "TF-38, 38680 Santiago del Teide",
+    "lat": 28.2438,
+    "lng": -16.7025,
+    "maps": "https://www.google.com/maps/search/?api=1&query=Mirador+de+las+Narices+del+Teide",
+    "notes": "לועות ההתפרצות ההיסטורית של 1798 ושדות הלבה השחורים בירידה לחוף הדרומי."
    },
    {
     "n": 9,
-    "name": "Mirador Archipenque",
-    "name_he": "תצפית ארצ'יפנקה על מצוקי לוס גיגאנטס בשקיעה",
-    "cat": "nature_viewpoint",
-    "prio": "מומלץ",
-    "time": "17:30 - 18:15",
-    "addr": "Calle Tomas Zerolo, 38683 Santiago del Teide",
-    "lat": 28.2435,
-    "lng": -16.8408,
-    "maps": "https://www.google.com/maps/search/?api=1&query=Mirador+Archipenque+Los+Gigantes",
-    "notes": "קירות הבזלת האדירים בגובה 600 מטר נצבעים בזהב ובאדום בשקיעה (18:10)."
-   },
-   {
-    "n": 10,
     "name": "Las Americas Pool & Private Patio Apartment 10",
     "name_he": "דירת דרום - פלאיה דה לאס אמריקאס",
     "cat": "lodging",
     "prio": "חובה",
-    "time": "19:00 - 19:45",
+    "time": "18:20 - 19:15",
     "addr": "Avenida Antonio Dominguez, 42 Bloque 4 - 7, 38660 Playa de las Américas",
     "lat": 28.0566,
     "lng": -16.7252,
@@ -956,12 +933,12 @@ const ITINERARY = [
     "notes": "צ'ק-אין (אישור 5739.209.307), חניה פרטית במקום (12 יורו ליום)."
    },
    {
-    "n": 11,
+    "n": 10,
     "name": "Bianco Restaurant",
     "name_he": "מסעדת ביאנקו במרכז ספארי",
     "cat": "restaurant",
     "prio": "מומלץ",
-    "time": "19:45 - 21:30",
+    "time": "19:15 - 21:30",
     "addr": "Centro Comercial Safari, Av. Las Américas, 38660 Playa de las Américas",
     "lat": 28.0545,
     "lng": -16.7288,
@@ -1051,7 +1028,7 @@ const ITINERARY = [
    {
     "time": "18:25–19:15",
     "tag": "חובה",
-    "html": "<strong>הצטיידות בסופרמרקט גדול (<code>HiperDino</code> / <code>Mercadona</code> באדחה):</strong> קניית מצרכים טריים, פירות, שישיות מים ונשנושים לטיידה.",
+    "html": "<strong>הצטיידות בסופרמרקט גדול (<code>HiperDino</code> / <code>Mercadona</code> באדחה):</strong> קניית מצרכים טריים, פירות, שישיות מים ונשנושים לטיול מערב האי של מחר.",
     "sub": [],
     "stops": [
      5
@@ -1140,104 +1117,81 @@ const ITINERARY = [
   "num": 6,
   "weekday": "חמישי",
   "date": "10.12.2026",
-  "title": "שמורת הר הגעש <code>Mount Teide</code> ברכבל, צילום ב-<code>Minas de San José</code>, ארוחת צהריים חמה בפראדור, שופינג אופציונלי ⬅ 3 שעות ספא תרמי מחומם ב-<code>Aqua Club Termal</code> בערב!",
+  "title": "טיול מעגלי מרהיב למערב האי מהדרום (ללא מזוודות ברכב!) – עץ הדרקון ב-<code>Icod</code>, בריכות <code>Garachico</code>, כפר <code>Masca</code>, מצוקי <code>Los Gigantes</code> ⬅ 3 שעות ספא תרמי מחומם ב-<code>Aqua Club Termal</code> בערב!",
   "intro": [
-   "<strong>פרטי הזמנת הרכבל וציוד חובה (נעול – ✅):</strong> כרטיסי רכבל הטיידה <strong><code>2UPU8-5EF1</code></strong> לשעה <strong><code>12:10</code></strong> (<strong>חובת התייצבות בשער העלייה ב-<code>11:50</code> – 20 דק' מראש!</strong>). נעלי הליכה סגורות מחורצות, פליז + מעיל רוח חם, כובע וכפפות."
+   "<strong>הסבר אסטרטגי:</strong> מכיוון שרכבל הטיידה הוקדם ליום שלישי (<code>08.12</code>), יום חמישי מוקדש לטיול מעגלי יפהפה ונינוח למערב האי (<code>Icod</code>, <code>Garachico</code>, <code>Masca</code> ו-<code>Los Gigantes</code>) ללא מזוודות ברכב ובאור יום מלא, עם סיום מרגיע במצוקי <code>Los Gigantes</code> ונסיעה קצרה של 25 דקות בלבד ישירות אל הספא התרמי המחומם ב-<code>17:15</code>!"
   ],
   "items": [
    {
-    "time": "08:30–09:55",
+    "time": "08:45–09:45",
+    "tag": "נסיעה",
+    "html": "<strong>נסיעה צפונה מהדירה בדרום בכביש <code>TF-1</code> ו-<code>TF-82</code> (דרך <code>Santiago del Teide</code> ומנהרת <code>El Tanque</code>) אל <code>Icod de los Vinos</code>:</strong> כ-60 דקות נסיעה נוחה, חניה בסמוך לפארק עץ הדרקון.",
+    "sub": [],
+    "stops": []
+   },
+   {
+    "time": "09:45–10:30",
     "tag": "מומלץ",
-    "html": "<strong>עלייה מדרום בכביש <code>TF-21</code> דרך הכפר <code>Vilaflor</code> ועצירה בעץ האורן הענק <code>El Pino Gordo</code>:</strong> צילום של העץ העבה והעתיק ביותר באי ותצפית כניסה לקלדרה.",
+    "html": "<strong>ביקור ב-<code>Icod de los Vinos</code>:</strong> עץ הדרקון הקדום <strong><code>El Drago Milenario</code></strong> (העץ הוותיק והענק ביותר בעולם מסוגו, בן כ-1,000 שנה), כיכר <code>Plaza de San Marcos</code> הציורית וטעימת ליקרים קנריים מקומיים.",
     "sub": [],
     "stops": [
      1
     ]
    },
    {
-    "time": "09:55–10:50",
+    "time": "10:30–10:45",
+    "tag": "נסיעה",
+    "html": "<strong>ירידה קצרה בכביש המפותל אל עיירת החוף ההיסטורית <code>Garachico</code> (15 דקות).</strong>",
+    "sub": [],
+    "stops": []
+   },
+   {
+    "time": "10:45–12:15",
     "tag": "מומלץ",
-    "html": "<strong>תצפית <code>Los Azulejos</code> ומתחם הסלעים <code>Roques de García</code>:</strong> תצפית על סלע <code>Roque Cinchado</code> המפורסם, מצוקי הבזלת הרב-גוניים ונוף הר טיידה (30 דק'). יוצאים לחניון הרכבל ב-<code>10:50</code>.",
+    "html": "<strong>סיור בעיירה הקולוניאלית <code>Garachico</code> ובריכות הלבה:</strong> העיירה ההיסטורית שנחרבה בהתפרצות געשית ב-1706 ושוקמה, מבצר האבן <code>Castillo de San Miguel</code>, בריכות הלבה השחורות הטבעיות <strong><code>El Caletón</code></strong> מול משברי האוקיינוס, וקפה / טאפאס מקומי.",
     "sub": [],
     "stops": [
      2
     ]
    },
    {
-    "time": "11:00–12:10",
-    "tag": "חובה",
-    "html": "<strong>חניה בחניון הרכבל, התארגנות ציוד, התייצבות בשער ב-<code>11:50</code> בדיוק והמתנה לעלייה לרכבל של <code>12:10</code>:</strong> בדיקת ביגוד חם (פליז, מעיל רוח, כובע וכפפות) ונעליים סגורות.",
+    "time": "12:15–13:00",
+    "tag": "נסיעה",
+    "html": "<strong>עלייה בכביש המצוקים הפראי והמפורסם <code>TF-436</code> ועצירה בתצפית הרכס <code>Mirador Cruz de Hilda</code>:</strong> נסיעה נופית עוצרת נשימה במעלה רכס <code>Teno</code> ותצפית דרמטית עמוק לתוך קניון מאסקה, הטרסות החקלאיות וכפר השודדים המבודד.",
     "sub": [],
     "stops": [
      3
     ]
    },
    {
-    "time": "12:10–13:30",
-    "tag": "חובה",
-    "html": "<strong>רכבל הר הגעש טיידה, תצפית פסגה ושביל <code>Pico Viejo</code>:</strong>",
-    "sub": [
-     "עלייה ברכבל לתחנה העליונה <code>La Rambleta</code> (3,555 מטר).",
-     "תצפית פנורמית מעל העננים והליכה בשביל התצפית הפתוח <strong><code>Sendero Pico Viejo</code> (<code>PNT 12</code>)</strong> לעבר הלוע הענק של פיקו וייחו ואיי האוקיינוס."
-    ],
-    "stops": []
-   },
-   {
-    "time": "13:30–13:50",
+    "time": "13:00–14:45",
     "tag": "מומלץ",
-    "html": "<strong>ירידה ברכבל לתחנה התחתונה וביקור בתערוכת <code>Science and Legend</code> (20 דק').</strong>",
-    "sub": [],
-    "stops": []
-   },
-   {
-    "time": "13:50–14:15",
-    "tag": "מומלץ",
-    "html": "<strong>עצירת צילום וסיור רגלי קצר בדיונות הפומיס של <code>Minas de San José</code>:</strong> נסיעה קצרה של 5 דקות. עצירת צילום והתרשמות מהנוף הירחי המוזהב של חול וולקני וסלעי בזלת (15–20 דק' עם מעיל חם, ללא ישיבה בקור ההררי!).",
+    "html": "<strong>ביקור בכפר המבודד <code>Masca</code> באור יום מלא וארוחת צהריים קלה:</strong> סיור רגלי קסום בין בתי האבן ההיסטוריים, עצי הדקל והקקטוסים על רכס הסכין, צילומים פנורמיים מרהיבים ועצירה לארוחת צהריים קלה / שתייה מרעננת מול נוף הקניון.",
     "sub": [],
     "stops": [
      4
     ]
    },
    {
-    "time": "14:15–15:25",
+    "time": "14:45–15:30",
+    "tag": "נסיעה",
+    "html": "<strong>ירידה דרך <code>Santiago del Teide</code> אל מצוקי <code>Los Gigantes</code> (כ-40–45 דק').</strong>",
+    "sub": [],
+    "stops": []
+   },
+   {
+    "time": "15:30–16:45",
     "tag": "מומלץ",
-    "html": "<strong>ארוחת צהריים חמה, מפנקת ונינוחה במסעדת <code>Parador de Las Cañadas del Teide</code>:</strong>",
-    "sub": [
-     "נסיעה קצרה של 5 דקות אל מבנה האבן ההיסטורי והחמים של הפראדור בלב הקלדרה.",
-     "ישיבה בחלל חם ונעים מול חלונות ענקיים המשקיפים אל פסגת הטיידה.",
-     "אכילת מרק קנרי חם, גבינה צלויה בדבש דקלים, תפוחי אדמה במוחו ודגים/בשרים מסורתיים. חוויה חמה ומנחמת אחרי הקור בפסגה (שעה אחת)."
-    ],
+    "html": "<strong>תצפית <code>Mirador Archipenque</code> על מצוקי <code>Los Gigantes</code> ושיטוט קצר במרינה:</strong> תצפית מרהיבה על קירות הבזלת האדירים בגובה 600 מטר הנופלים אנכית לאוקיינוס, וזמן קפה/גלידה נינוח מול המצוקים.",
+    "sub": [],
     "stops": [
      5
     ]
    },
    {
-    "time": "15:25–15:55",
-    "tag": "מומלץ",
-    "html": "<strong>תצפית לועות ההתפרצות <code>Mirador de las Narices del Teide</code>:</strong> עצירת צילום מרהיבה על כביש <code>TF-38</code> המשקיפה על לועות ההתפרצות ההיסטורית של 1798 ושדות הלבה השחורים.",
-    "sub": [],
-    "stops": [
-     6
-    ]
-   },
-   {
-    "time": "15:55–16:35",
-    "tag": "",
-    "html": "<strong>ירידה פנורמית בכביש <code>TF-38</code> דרך שדות הלבה ויערות האורן של <code>Chío</code> אל <code>Adeje</code> (40 דק').</strong>",
-    "sub": [],
-    "stops": []
-   },
-   {
-    "time": "16:35–17:05",
-    "tag": "אופציונלי",
-    "html": "<strong>עצירת קפה ושופינג ב-<code>Galeón Outlet</code> ב-<code>Adeje</code>:</strong> (אופציונלי בלבד. ניתן לוותר ולהגיע ישירות למתחם הספא).",
-    "sub": [],
-    "stops": []
-   },
-   {
-    "time": "17:05–17:15",
-    "tag": "",
-    "html": "<strong>נסיעה קצרה אל מתחם הספא <code>Aqua Club Termal</code> ב-<code>Costa Adeje</code>.</strong>",
+    "time": "16:45–17:15",
+    "tag": "נסיעה",
+    "html": "<strong>נסיעה קצרה וישירה (25–30 דק') בכביש <code>TF-1</code> אל מתחם הספא <code>Aqua Club Termal</code> ב-<code>Costa Adeje</code>.</strong>",
     "sub": [],
     "stops": []
    },
@@ -1248,10 +1202,10 @@ const ITINERARY = [
     "sub": [
      "<strong>פרטי הזמנה:</strong> חבילת <strong><code>VIP Thermal Circuit (Non Resident)</code></strong> לשעה <strong><code>17:30</code></strong> (התייצבות מומלצת ב-<code>17:15</code> לקבלת חלוקים ומגבות בדלפק, משך: 3 שעות / 180 דק'). מחיר: <strong><code>118.00 €</code></strong> לזוג (שולם במלואו מראש).",
      "<strong>תכולת החבילה:</strong> 3 שעות במסלול התרמי המקורה (<code>Circuito Termal</code> ב-34–36 מעלות, בריכת ציפה <code>Flotarium</code>, ג'קוזי ענק, סאונות וחמאם טורקי), 2.5 שעות שמורות במיטה באלינזית פרטית (<code>Private Balinese Bed</code>), כיבוד קל (פירות העונה או נאצ'וס עם גוואקמולי) + קאווה או מיץ טבעי, חלוקי רחצה, מגבות וכפכפים כלולים.",
-     "חימום מושלם, שחרור שרירים והרגעת הגוף מיד לאחר הקור והמאמץ בהר הגעש. ביטול חינם במערכת <code>Spalopia</code> עד יום רביעי <strong><code>09.12.2026</code></strong> בשעה <strong><code>17:30</code></strong>."
+     "פינוק ושחרור שרירים מושלם אחרי יום הנסיעות המפותלות במערב האי. ביטול חינם במערכת <code>Spalopia</code> עד יום רביעי <strong><code>09.12.2026</code></strong> בשעה <strong><code>17:30</code></strong>."
     ],
     "stops": [
-     7
+     6
     ]
    },
    {
@@ -1264,88 +1218,75 @@ const ITINERARY = [
   ],
   "lodging": "<code>Las Americas Pool &amp; Private Patio Apartment 10</code>, <code>Playa de las Américas</code> (לילה 3 מתוך 4).",
   "iso": "2026-12-10",
-  "title_en": "Teide Volcano Cable Car, Roques de García, Warm Lunch at Parador & 3h Thermal Spa at Aqua Club",
+  "title_en": "West Loop from South (No Luggage): Icod Dragon Tree, Garachico, Masca, Los Gigantes & 3h Thermal Spa at Aqua Club",
   "stops": [
    {
     "n": 1,
-    "name": "El Pino Gordo",
-    "name_he": "עץ האורן הענק אל פינו גורדו בווילאפלור",
+    "name": "El Drago Milenario",
+    "name_he": "פארק עץ הדרקון העתיק באיקוד",
     "cat": "nature_viewpoint",
     "prio": "מומלץ",
-    "time": "09:15 - 09:55",
-    "addr": "TF-21, 38613 Vilaflor",
-    "lat": 28.1612,
-    "lng": -16.6342,
-    "maps": "https://www.google.com/maps/search/?api=1&query=Pino+Gordo+Vilaflor",
-    "notes": "עצירת צילום בעץ האורן העבה והעתיק ביותר באי בדרך העלייה לקלדרה."
+    "time": "09:45 - 10:30",
+    "addr": "Plaza de San Marcos, 38430 Icod de los Vinos",
+    "lat": 28.3668,
+    "lng": -16.7218,
+    "maps": "https://www.google.com/maps/search/?api=1&query=El+Drago+Milenario+Icod+de+los+Vinos",
+    "notes": "העץ העתיק והענק ביותר בעולם מסוגו (כבן 1,000 שנה) וכיכר סן מרקוס."
    },
    {
     "n": 2,
-    "name": "Roques de García & Mirador Los Azulejos",
-    "name_he": "סלעי רוקס דה גרסיה ותצפית לוס אסולחוס",
+    "name": "Piscinas Naturales El Caletón & Garachico",
+    "name_he": "בריכות הלבה אל קלטון ומרכז גראצ'יקו",
     "cat": "nature_viewpoint",
     "prio": "מומלץ",
-    "time": "09:55 - 10:50",
-    "addr": "TF-21, 38300 Teide National Park",
-    "lat": 28.2235,
-    "lng": -16.6308,
-    "maps": "https://www.google.com/maps/place/Roques+de+Garc%C3%ADa/data=!4m7!3m6!1s0xc6a8516dbd16569:0x640da7f77e75f85e!8m2!3d28.2242148!4d-16.6321404!16s%2Fg%2F11txfbm6vx!19sChIJaWXR2xaFagwRXvh1fvenDWQ",
-    "notes": "סלע Roque Cinchado המפורסם, מצוקי בזלת רב-גוניים ונוף הר טיידה."
+    "time": "10:45 - 12:15",
+    "addr": "Av. Marítima, 38450 Garachico",
+    "lat": 28.3732,
+    "lng": -16.7635,
+    "maps": "https://www.google.com/maps/search/?api=1&query=Piscinas+Naturales+El+Caleton+Garachico",
+    "notes": "בריכות הלבה השחורות שנוצרו בהתפרצות 1706, מבצר סן מיגל וטאפאס מקומי."
    },
    {
     "n": 3,
-    "name": "Teleférico del Teide",
-    "name_he": "רכבל הר הגעש טיידה",
-    "cat": "attraction_must",
-    "prio": "חובה",
-    "time": "11:50 - 13:50",
-    "addr": "TF-21, km 40.2, 38300 Teide National Park",
-    "lat": 28.2547,
-    "lng": -16.6258,
-    "maps": "https://www.google.com/maps/place/Teide+Cable+Car/data=!4m7!3m6!1s0xc6a8386feaf6b95:0x8a90b97491150633!8m2!3d28.2544624!4d-16.6258129!16s%2Fg%2F120jfbpd!19sChIJlWuv_oaDagwRMwYVkXS5kIo",
-    "notes": "התייצבות בשער ב-11:50, עלייה ב-12:10 (אישור 2UPU8-5EF1). תצפית פסגה La Rambleta (3,555 מ') ושביל Pico Viejo."
+    "name": "Mirador Cruz de Hilda",
+    "name_he": "תצפית הרכס קרוז דה הילדה",
+    "cat": "nature_viewpoint",
+    "prio": "מומלץ",
+    "time": "12:30 - 13:00",
+    "addr": "TF-436, 38489 Buenavista del Norte",
+    "lat": 28.3115,
+    "lng": -16.8402,
+    "maps": "https://www.google.com/maps/search/?api=1&query=Mirador+Cruz+de+Hilda+Masca",
+    "notes": "תצפית דרמטית במעלה כביש המצוקים TF-436 עמוק לתוך קניון מסקה."
    },
    {
     "n": 4,
-    "name": "Minas de San José",
-    "name_he": "מינס דה סן חוסה - נוף ירחי מוזהב",
+    "name": "Masca Village",
+    "name_he": "הכפר המבודד מסקה",
     "cat": "nature_viewpoint",
     "prio": "מומלץ",
-    "time": "13:50 - 14:15",
-    "addr": "TF-21, 38300 Teide National Park",
-    "lat": 28.2698,
-    "lng": -16.5925,
-    "maps": "https://www.google.com/maps/place/Minas+de+San+Jose/data=!4m7!3m6!1s0xc6a83b170e25c77:0x425b27d900bc79ce!8m2!3d28.2658618!4d-16.588666!16s%2Fg%2F11bwq6ptqr!19sChIJd1zicLGDagwRznm8ANknW0I",
-    "notes": "עצירת צילום בנוף הירחי המוזהב של חול וולקני וסלעי בזלת."
+    "time": "13:00 - 14:45",
+    "addr": "Masca, 38489 Buenavista del Norte",
+    "lat": 28.3054,
+    "lng": -16.8405,
+    "maps": "https://www.google.com/maps/search/?api=1&query=Masca+Tenerife",
+    "notes": "ביקור בכפר השודדים הציורי באור יום מלא על רכס הסכין."
    },
    {
     "n": 5,
-    "name": "Parador de Las Cañadas del Teide",
-    "name_he": "מסעדת פראדור דה לאס קניאדס דל טיידה",
-    "cat": "restaurant",
+    "name": "Mirador Archipenque",
+    "name_he": "תצפית ארצ'יפנקה על מצוקי לוס גיגאנטס בשקיעה",
+    "cat": "nature_viewpoint",
     "prio": "מומלץ",
-    "time": "14:15 - 15:25",
-    "addr": "TF-21, km 41.5, 38300 Teide National Park",
-    "lat": 28.2248,
-    "lng": -16.6262,
-    "maps": "https://www.google.com/maps/search/?api=1&query=Parador+de+Las+Canadas+del+Teide",
-    "notes": "ארוחת צהריים חמה ומפנקת בחלל חם עם חלונות ענק מול הטיידה, מרק חם, גבינה צלויה ודגים."
+    "time": "15:30 - 16:45",
+    "addr": "Calle Tomas Zerolo, 38683 Santiago del Teide",
+    "lat": 28.2435,
+    "lng": -16.8408,
+    "maps": "https://www.google.com/maps/search/?api=1&query=Mirador+Archipenque+Los+Gigantes",
+    "notes": "קירות הבזלת האדירים בגובה 600 מטר נצבעים בזהב ובאדום בשקיעה (18:10)."
    },
    {
     "n": 6,
-    "name": "Mirador de las Narices del Teide",
-    "name_he": "תצפית נריסס דל טיידה בכביש TF-38",
-    "cat": "nature_viewpoint",
-    "prio": "מומלץ",
-    "time": "15:25 - 15:55",
-    "addr": "TF-38, 38680 Santiago del Teide",
-    "lat": 28.2438,
-    "lng": -16.7025,
-    "maps": "https://www.google.com/maps/search/?api=1&query=Mirador+de+las+Narices+del+Teide",
-    "notes": "לועות ההתפרצות ההיסטורית של 1798 ושדות הלבה השחורים בירידה לחוף הדרומי."
-   },
-   {
-    "n": 7,
     "name": "Aqua Club Termal",
     "name_he": "ספא תרמי מחומם אקווה קלאב טרמל",
     "cat": "attraction_must",
@@ -1365,7 +1306,7 @@ const ITINERARY = [
   "date": "11.12.2026",
   "title": "בוקר 2 צלילות מודרכות לאיל &amp; בוקר שלווה למירי ⬅ צהריים דגים ב-<code>Los Abrigos</code> ⬅ מסלול <code>Montaña Amarilla</code> ⬅ שקיעה ב-<code>Playa de La Tejita</code> ⬅ ארוחת ערב שישי חגיגית",
   "intro": [
-   "<strong>בטיחות דקומפרסיה וגובה (DCS):</strong> הר טיידה בוצע אתמול. מסיום הצלילות (סביב <code>13:15</code>) ועד ההמראה בשבת (<code>14:20</code>) יש <strong>מעל 25 שעות מנוחה מלאות בגובה פני הים</strong> (עמידה מלאה בתקני <code>DAN</code> ו-<code>PADI</code>)."
+   "<strong>בטיחות דקומפרסיה וגובה (DCS):</strong> הר טיידה בוצע ביום שלישי (<code>08.12</code>). מסיום הצלילות (סביב <code>13:15</code>) ועד ההמראה בשבת (<code>14:20</code>) יש <strong>מעל 25 שעות מנוחה מלאות בגובה פני הים</strong> (עמידה מלאה בתקני <code>DAN</code> ו-<code>PADI</code>)."
   ],
   "items": [
    {
