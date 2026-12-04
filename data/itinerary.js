@@ -53,13 +53,15 @@ const ITINERARY = [
    {
     "time": "19:50–22:15",
     "tag": "מומלץ",
-    "html": "<strong>סיור ערב רגלי תחת אורות החג וארוחת ערב ברובע הדייגים:</strong>",
+    "html": "<strong>סיור ערב רגלי תחת אורות ושווקי החג וארוחת ערב ברובע הדייגים:</strong>",
     "sub": [
-     "הליכה רגלית נעימה (10 דקות) דרך טיילת <code>San Telmo</code> אל כיכר <code>Plaza del Charco</code> המוארת באורות דצמבר וחג המולד, ואל סמטאות האבן של רובע הדייגים <code>La Ranilla</code> ורחוב <code>Calle Méquinez</code>.",
-     "ארוחת ערב מקומית: דגים טריים כשרים על הפלנצ'ה ו-<code>Papas Arrugadas</code> עם רוטב מוחו למירי, ומנות קנריות מסורתיות לאיל. חזרה לדירה ברגל."
+     "הליכה רגלית נעימה (10 דקות) דרך טיילת <code>San Telmo</code> אל כיכר <code>Plaza del Charco</code> המוארת באורות דצמבר וחג המולד, <strong>שווקי חג המולד</strong> ב-<code>Explanada del Muelle</code> (גם חניה ציבורית חינם) וב-<code>Plaza de los Reyes Católicos</code>, ואל סמטאות האבן של רובע הדייגים <code>La Ranilla</code> ורחוב <code>Calle Méquinez</code>.",
+     "ארוחת ערב מקומית: דגים טריים כשרים על הפלנצ'ה ו-<code>Papas Arrugadas</code> עם רוטב מוחו למירי, ומנות קנריות מסורתיות לאיל. <em>(אופציה קולינרית אותנטית לאחד הערבים בצפון, ימים 1–3: <strong><code>Guachinche Los Gómez</code></strong> – מסעדת <code>Guachinche</code> קנרית כפרית עם יין ביתי, <code>Queso Asado</code> למירי ובשרים קנריים לאיל)</em>. חזרה לדירה ברגל."
     ],
     "stops": [
-     4
+     4,
+     5,
+     6
     ]
    }
   ],
@@ -118,6 +120,32 @@ const ITINERARY = [
     "lng": -16.5505,
     "maps": "https://www.google.com/maps/place/Pl.+del+Charco,+38400+Puerto+de+la+Cruz,+Santa+Cruz+de+Tenerife,+%D7%A1%D7%A4%D7%A8%D7%93%E2%80%AD/@28.4164592,-16.5510383,17z/data=!3m1!4b1!4m6!3m5!1s0xc6a7f9372c02af9:0x78edfc321134dd4d!8m2!3d28.4164592!4d-16.5510383!16s%2Fg%2F11pxlv_wkn",
     "notes": "אורות חג מולד, סמטאות האבן של La Ranilla וארוחת ערב דגים כשרים למירי על הפלנצ'ה."
+   },
+   {
+    "n": 5,
+    "name": "Explanada del Muelle & Plaza de los Reyes Católicos",
+    "name_he": "שווקי חג המולד (פורטו דה לה קרוז)",
+    "cat": "culture_city",
+    "prio": "מומלץ",
+    "time": "19:50 - 22:15",
+    "addr": "Explanada del Muelle, 38400 Puerto de la Cruz",
+    "lat": 28.4176,
+    "lng": -16.5515,
+    "maps": "https://www.google.com/maps/search/?api=1&query=Explanada+del+Muelle+Puerto+de+la+Cruz+Tenerife",
+    "notes": "שווקי חג המולד וחניה ציבורית חינם בפורטו דה לה קרוז."
+   },
+   {
+    "n": 6,
+    "name": "Guachinche Los Gómez",
+    "name_he": "גואצ'ינצ'ה לוס גומז (אוכל קנרי אותנטי)",
+    "cat": "food_restaurant",
+    "prio": "אופציונלי",
+    "time": "אופציונלי (ימים 1-3 בצפון)",
+    "addr": "Camino los Gómez, 21, 38314 La Orotava",
+    "lat": 28.3976,
+    "lng": -16.5193,
+    "maps": "https://www.google.com/maps/search/?api=1&query=Guachinche+Los+Gomez+La+Orotava+Tenerife",
+    "notes": "מסעדת Guachinche קנרית אותנטית בצפון: יין ביתי, Queso Asado למירי ובשרים קנריים לאיל."
    }
   ]
  },
@@ -125,9 +153,9 @@ const ITINERARY = [
   "num": 2,
   "weekday": "ראשון",
   "date": "06.12.2026",
-  "title": "עוקפים את מרתון אנאגה ⬅ <code>Loro Parque</code> ברגל בבוקר, הבירה <code>Santa Cruz</code>, בזיליקת <code>Candelaria</code> מול האוקיינוס ומופע הגוספל ב-<code>Teatro Leal</code>",
+  "title": "<code>Loro Parque</code> בבוקר ⬅ הבירה <code>Santa Cruz</code> ⬅ <code>Candelaria</code> (<code>+</code> אופציה <code>Pirámides de Güímar</code>) ⬅ ישירות לערב חג ומופע הגוספל ב-<code>Teatro Leal</code>",
   "intro": [
-   "<strong>הסבר אסטרטגי:</strong> ביום ראשון נמנעים לחלוטין מעלייה לשמורת אנאגה ומכניסה לחניוני לה לגונה בשעות היום, עקב אירועי מרתון אנאגה הענק (<code>K42 Canarias Anaga Marathon</code>) שקו הזינוק והסיום שלו ב-<code>Plaza del Cristo</code> והרצים ממלאים את שבילי הרכס. במקום זאת, מנצלים את הבוקר לביקור חלק ב-<code>Loro Parque</code> ברגל (ללא רכב וללא פקקים), יורדים באוטוסטרדה הרחבה לבירה ולבזיליקת קנדלריה, ומגיעים ללה לגונה בערב (לאחר סיום המרתון ב-<code>18:00</code>) לשוק החג ולמופע הגוספל המרהיב!"
+   "<strong>הסבר אסטרטגי:</strong> ביום ראשון נמנעים לחלוטין מעלייה לשמורת אנאגה ומכניסה לחניוני לה לגונה בשעות היום עקב מרתון אנאגה (<code>K42 Canarias Anaga Marathon</code>). בבוקר הולכים ברגל ל-<code>Loro Parque</code> (לפי לו\"ז מופעים מדויק), ב-<code>12:30</code> מתרעננים קצר בדירה ומעמיסים בגדים חמים/חגיגיים לרכב, ממשיכים ל-<code>Santa Cruz</code> ו-<code>Candelaria</code>, ונוסעים <strong>ישירות ל-<code>La Laguna</code></strong> (חוסך ~55 דקות נהיגה מיותרת הלוך-חזור לדירה!)."
   ],
   "items": [
    {
@@ -149,112 +177,96 @@ const ITINERARY = [
    {
     "time": "09:30–12:30",
     "tag": "מומלץ",
-    "html": "<strong>ביקור ממוקד ב-<code>Loro Parque</code> (3 שעות בדיוק!):</strong>",
+    "html": "<strong>ביקור ממוקד ב-<code>Loro Parque</code> (3 שעות מדויקות לפי שעות המופעים הרשמיות!):</strong>",
     "sub": [
-     "עולם הקרח של הפינגווינים <code>Planet Penguin</code> ומנהרת הכרישים והמדוזות <code>AquaViva</code> בשעה וחצי הראשונות (לפני הגעת אוטובוסי התיירים מהדרום!).",
-     "מופע אריות הים ומופע הדולפינים.",
-     "<strong><code>11:45–12:20</code> – מופע האורקות הענק <code>Orca Ocean</code> (גולת הכותרת!):</strong> התייצבות באצטדיון לקראת תחילת המופע ב-<code>11:55</code> (ישיבה מעל שורה 6 למניעת הרטבה).",
-     "גשרי הצמרות <code>Katandra Treetops</code> ויציאה מסודרת מהפארק ב-<code>12:30</code> בשיא הפעילות."
+     "<strong><code>09:30–09:45</code> – כניסה מהירה, <code>Thai Village</code> ו-<code>Planet Penguin</code>:</strong> הליכה ישירה להיכל הקרח של הפינגווינים עם הפתיחה לפני אוטובוסי הקבוצות.",
+     "<strong><code>09:45–10:05</code> – מופע אריות הים (<code>Sea Lions</code>):</strong> מופע אנרגטי של ~20 דק' <em>(שעות רשמיות: <code>09:45</code>, <code>10:45</code>, <code>13:45</code>, <code>14:45</code>)</em>.",
+     "<strong><code>10:05–10:50</code> – מופע התוכים (<code>Loro Show</code> ב-<code>10:25</code>) או מסלול מים וצמרות:</strong> <em>(שעות רשמיות <code>Loro Show</code>: <code>10:25</code>, <code>12:30</code>, <code>14:30</code>, <code>15:30</code>, <code>16:45</code>)</em>. לחלופין – ביקור נינוח ב-<code>AquaViva</code> (מדוזות), מנהרת הכרישים וגשרי הצמרות <code>Katandra Treetops</code>.",
+     "<strong><code>10:50–11:20</code> – מופע הדולפינים (<code>Dolphins</code> ב-<code>11:00</code>):</strong> התייצבות ב-<code>10:50</code> לתפיסת מקום טוב <em>(שעות רשמיות: <code>11:00</code>, <code>13:00</code>, <code>16:15</code>)</em>.",
+     "<strong><code>11:20–11:45</code> – השלמת <code>AquaViva</code> / מנהרת הכרישים / <code>Katandra Treetops</code></strong> בדרך לאצטדיון האורקות.",
+     "<strong><code>11:45–12:20</code> – מופע האורקות הענק <code>Orca Ocean</code> ב-<code>11:55</code> (גולת הכותרת!):</strong> התייצבות ב-<code>11:45</code>, <strong>ישיבה מעל שורה 6</strong> (מחוץ ל-<code>Splash Zone</code> למניעת הרטבה) <em>(שעות רשמיות: <code>11:55</code>, <code>15:15</code>; מומלץ לאמת את הלוח היומי בכניסה)</em>.",
+     "<strong><code>12:20–12:30</code> – יציאה מסודרת מהפארק</strong> ברגל חזרה לדירה."
     ],
     "stops": [
      2
     ]
    },
    {
-    "time": "12:30–12:45",
-    "tag": "",
-    "html": "<strong>הליכה רגלית חזרה לדירה ואיסוף הרכב מהחניה הפרטית.</strong>",
+    "time": "12:30–13:00",
+    "tag": "חובה",
+    "html": "<strong>חזרה רגלית לדירה, התרעננות קצרה והעמסת בגדי ערב לרכב:</strong> מנוחה קלה, הכנסת ז'קט/בגדים חמים וחגיגיים יותר לתא המטען לקראת הערב הקריר ב-<code>La Laguna</code>, ויציאה מהחניה הפרטית <code>B52</code>.",
     "sub": [],
     "stops": []
    },
    {
-    "time": "12:45–13:20",
+    "time": "13:00–13:35",
     "tag": "",
     "html": "<strong>נסיעה באוטוסטרדה <code>TF-5</code> אל הבירה <code>Santa Cruz de Tenerife</code>:</strong> נסיעה מהירה ונוחה (כ-35 ק\"מ), חניה בחניון התת-קרקעי המרווח של <code>Plaza de España</code>.",
     "sub": [],
     "stops": []
    },
    {
-    "time": "13:20–14:45",
+    "time": "13:35–15:25",
     "tag": "מומלץ",
-    "html": "<strong>סיור רגלי בבירה <code>Santa Cruz</code> וארוחת צהריים / טאפאס:</strong>",
+    "html": "<strong>סיור רגלי נינוח בבירה <code>Santa Cruz</code>, טאפאס ו-<code>[אופציונלי]</code> <code>Palmetum</code>:</strong>",
     "sub": [
-     "כיכר ספרד המרכזית (<code>Plaza de España</code>) עם אגם המים הענק ומבני הממשל.",
-     "שוק האוכל ההיסטורי הססגוני <strong><code>Mercado Nuestra Señora de África</code></strong> (שוק מקורה קולוניאלי מרהיב, דוכני פירות טרופיים ומעדנים מקומיים).",
+     "כיכר ספרד המרכזית (<code>Plaza de España</code>) עם אגם המים הענק, מדרחוב <strong><code>Calle Castillo</code></strong> המואר והפארק העירוני הסובטרופי <strong><code>Parque García Sanabria</code></strong>.",
+     "שוק האוכל ההיסטורי הססגוני <strong><code>Mercado Nuestra Señora de África</code></strong> (שוק מקורה קולוניאלי, דוכני פירות טרופיים ומעדנים מקומיים) וארוחת טאפאס/דגים טריים.",
      "מבט על האודיטוריום העתידני של סנטיאגו קלטרווה (<code>Auditorio de Tenerife Adán Martín</code>) מול גלי הים.",
-     "עצירה לארוחת טאפאס אותנטית או דגים טריים בכיכרות העיר."
+     "<strong><code>[אופציונלי]</code> גן הדקלים הלאומי <code>Palmetum</code>:</strong> צמוד לאודיטוריום, אוסף הדקלים הגדול באירופה ותצפיות מרהיבות על האוקיינוס (פתוח עד <code>18:00</code>, כניסה אחרונה <code>17:00</code>)."
     ],
     "stops": [
      3,
-     4
+     4,
+     5
     ]
    },
    {
-    "time": "14:45–15:15",
+    "time": "15:25–15:50",
     "tag": "",
     "html": "<strong>נסיעה דרומה בכביש המהיר <code>TF-1</code> אל עיירת החוף <code>Candelaria</code>:</strong> נסיעה חלקה לאורך קו החוף המזרחי (כ-20 ק\"מ).",
     "sub": [],
     "stops": []
    },
    {
-    "time": "15:15–16:15",
+    "time": "15:50–17:15",
     "tag": "מומלץ",
-    "html": "<strong>ביקור במרכז הרוחני של האי – <code>Basílica de Nuestra Señora de Candelaria</code>:</strong>",
+    "html": "<strong>בזיליקת <code>Candelaria</code> מול האוקיינוס + <code>[אופציונלי]</code> <code>Pirámides de Güímar</code>:</strong>",
     "sub": [
-     "הבזיליקה המלכותית המרשימה היושבת ישירות על שפת האוקיינוס – משכנה של הפטרונית השחורה של כל האיים הקנריים (<code>La Virgen Morena</code>).",
-     "התרשמות מ-<strong>9 פסלי הברונזה הענקיים של מלכי הגואנצ'ים הקדומים (<code>Menceyes</code>)</strong> הניצבים בגאון על הרציף מול משברי הגלים.",
-     "אווירת יום ראשון קדושה ומרגשת, תפילה וביקור באוצרות האמנות הדתית."
+     "ביקור ב-<strong><code>Basílica de Nuestra Señora de Candelaria</code></strong> – המרכז הרוחני של האיים הקנריים על קו המים, משכנה של הפטרונית השחורה (<code>La Virgen Morena</code>), וזמן נינוח לקפה/גלידה בטיילת מול הגלים. <em>(הערה: פסלי הברונזה בכיכר הוסרו זמנית עקב עבודות שיפוץ הכיכר)</em>.",
+     "<strong><code>[אופציונלי]</code> הפירמידות של גוימאר (<code>Pirámides de Güímar</code>):</strong> כ-15 דקות נסיעה דרומה מ-<code>Candelaria</code> על <code>TF-1</code> – פארק אתנוגרפי וגן בוטני מרשים עם 6 פירמידות מדרגות מאבן לבה, תערוכת תור היירדאל ו\"גן הרעילים\" (פתוח כל יום <code>10:00–18:00</code> כולל ראשון <code>06.12</code>)."
     ],
     "stops": [
-     5
-    ]
-   },
-   {
-    "time": "16:15–16:45",
-    "tag": "",
-    "html": "<strong>נסיעה חזרה צפונה ב-<code>TF-1</code> ו-<code>TF-5</code> לרובע <code>La Paz</code> ב-<code>Puerto de la Cruz</code>.</strong>",
-    "sub": [],
-    "stops": []
-   },
-   {
-    "time": "16:45–17:30",
-    "tag": "אופציונלי",
-    "html": "<strong>הגן הבוטני המלכותי <code>Jardín Botánico</code> בפורטו דה לה קרוז:</strong> ביקור בגן שהוקם ב-1788 בפקודת מלך ספרד, עץ הפיקוס הענק בן 200 שנה ששורשי האוויר שלו יוצרים יער שלם (כניסה <code>3 €</code>, פתוח עד <code>18:00</code>).",
-    "sub": [],
-    "stops": [
-     6
-    ]
-   },
-   {
-    "time": "17:30–18:30",
-    "tag": "",
-    "html": "<strong>התרעננות בדירה ב-<code>Puerto de la Cruz</code>:</strong> מקלחת, מנוחה והתארגנות בלבוש חגיגי לקראת מופע הערב.",
-    "sub": [],
-    "stops": []
-   },
-   {
-    "time": "18:30–19:00",
-    "tag": "",
-    "html": "<strong>נסיעה בכביש <code>TF-5</code> אל חניון <code>Parking Las Quinteras</code> בסן קריסטובל דה לה לגונה:</strong> אירועי מרתון <code>K42</code> בכיכר הסתיימו ב-<code>18:00</code>, הכבישים והחניונים פנויים! חניה נוחה ומרווחת כ-350 מטר ממרכז העיר העתיקה.",
-    "sub": [],
-    "stops": [
+     6,
      7
     ]
    },
    {
-    "time": "19:00–20:00",
-    "tag": "מומלץ",
-    "html": "<strong>שיטוט בין אורות חג המולד ברחובות הקולוניאליים וארוחת טאפאס:</strong> רחוב <code>Calle Carrera</code>, שוק חג המולד, עצירה לכוס יין מקומי, טאפאס וקפה <code>Barraquito</code>. <em>(דגש: פתיחת דלתות ב-<code>Teatro Leal</code> ב-<code>19:30</code> – להגיע בזמן לפני <code>20:00</code>!)</em>.",
+    "time": "17:15–17:40",
+    "tag": "",
+    "html": "<strong>נסיעה ישירה מ-<code>Candelaria</code> צפונה (<code>TF-1</code> ו-<code>TF-2</code>) אל חניון <code>Parking Las Quinteras</code> ב-<code>La Laguna</code>:</strong> כ-25 דקות נסיעה בלבד ללא חזרה לפורטו דה לה קרוז! אירועי מרתון <code>K42</code> ב-<code>Plaza del Cristo</code> מסתיימים ב-<code>18:00</code>, והחניון נוח ומרווח כ-350 מטר מהמרכז העתיק.",
     "sub": [],
+    "stops": [
+     8
+    ]
+   },
+   {
+    "time": "17:40–19:30",
+    "tag": "מומלץ",
+    "html": "<strong>שקיעה, אורות חג המולד, כיכרות העיר העתיקה וארוחת ערב מוקדמת ב-<code>La Laguna</code>:</strong>",
+    "sub": [
+     "החלפה לבגדים החמים/חגיגיים מהרכב, שיטוט נינוח ב-<code>Calle Carrera</code>, <strong><code>Catedral de San Cristóbal de La Laguna</code></strong>, כיכר <strong><code>Plaza del Adelantado</code></strong> ושוק חג המולד (<code>Mercadillo Navideño</code>) ב-<strong><code>Plaza del Cristo</code></strong>.",
+     "ארוחת ערב מוקדמת / טאפאס, יין וקפה <code>Barraquito</code> בנחת לפני המופע. <em>(הערה: חנויות הוינטג' והיד שנייה סגורות ביום ראשון – משובצות מחר ביום שני!)</em>."
+    ],
     "stops": []
    },
    {
-    "time": "20:00–21:45",
+    "time": "19:30–21:45",
     "tag": "חובה",
     "html": "<strong>מופע פסטיבל הגוספל ה-21 בתיאטרון ההיסטורי <code>Teatro Leal</code>: <code>Cinque Cullar &amp; The International Peace Troupe</code> (הוזמן ב-<code>Tickety.es</code> – ✅):</strong> מס' הזמנה <strong><code>3026WlAsl8tX</code></strong> (אישור תשלום <code>981992</code>), קודי כרטיסים <strong><code>X3KD8JMK</code></strong> ו-<strong><code>CGY1YD2S</code></strong>, מושבים צמודים <code>Patio 2, Fila I, Butaca 17 &amp; 19</code>. מחיר: <strong><code>61.60 €</code></strong> לזוג (<code>30.80 €</code> לכרטיס, שולם במלואו, ללא החזר). פתיחת דלתות ב-<strong><code>19:30</code></strong>, תחילת מופע ב-<strong><code>20:00</code></strong> (<strong>אין כניסה למאחרים</strong>, מומלץ להביא דרכון מקורי).",
     "sub": [],
     "stops": [
-     8
+     9
     ]
    },
    {
@@ -267,7 +279,7 @@ const ITINERARY = [
   ],
   "lodging": "<code>Puerto de la Cruz</code> (לילה 2 מתוך 3).",
   "iso": "2026-12-06",
-  "title_en": "Loro Parque Morning, Capital Santa Cruz, Candelaria Basilica & Gospel at Teatro Leal",
+  "title_en": "Loro Parque Shows, Capital Santa Cruz, Candelaria Basilica (+ Güímar) & Gospel at Teatro Leal",
   "stops": [
    {
     "n": 1,
@@ -293,7 +305,7 @@ const ITINERARY = [
     "lat": 28.4081,
     "lng": -16.5647,
     "maps": "https://www.google.com/maps/search/?api=1&query=Loro+Parque+Tenerife",
-    "notes": "3 שעות ביקור ממוקד ברגל ללא פקקים: עולם הפינגווינים, אריות ים וגולת הכותרת מופע האורקות ב-11:55."
+    "notes": "3 שעות ממוקדות לפי שעות המופעים הרשמיות: 09:30 Planet Penguin | 09:45 אריות ים | 10:25 תוכים (או AquaViva/Katandra) | 11:00 דולפינים | 11:55 מופע האורקות Orca Ocean (לשבת מעל שורה 6)."
    },
    {
     "n": 3,
@@ -301,12 +313,12 @@ const ITINERARY = [
     "name_he": "כיכר ספרד ושוק אפריקה בסנטה קרוז",
     "cat": "culture_city",
     "prio": "מומלץ",
-    "time": "13:20 - 14:45",
+    "time": "13:35 - 15:25",
     "addr": "Av. Marítima, 38003 Santa Cruz de Tenerife",
     "lat": 28.4674,
     "lng": -16.2472,
     "maps": "https://www.google.com/maps/place/Plaza+de+Espa%C3%B1a/@28.4676874,-16.2473624,18z/data=!3m1!4b1!4m6!3m5!1s0xc41cb0050fb49ed:0xe173c7bb57021828!8m2!3d28.4676874!4d-16.2473624!16s%2Fg%2F11zy9wcc7h",
-    "notes": "חניה תת-קרקעית בכיכר ספרד, ביקור בשוק המקורה ההיסטורי וארוחת טאפאס / דגים."
+    "notes": "כיכר ספרד, מדרחוב Calle Castillo, פארק Parque García Sanabria, שוק אפריקה ואופציה לגן הדקלים Palmetum (עד 18:00)."
    },
    {
     "n": 4,
@@ -314,7 +326,7 @@ const ITINERARY = [
     "name_he": "האודיטוריום של טנריף - קלטרווה",
     "cat": "culture_city",
     "prio": "מומלץ",
-    "time": "14:15 - 14:45",
+    "time": "14:45 - 15:25",
     "addr": "Av de la Constitucion, 1, 38003 Santa Cruz de Tenerife",
     "lat": 28.4559,
     "lng": -16.2514,
@@ -323,50 +335,63 @@ const ITINERARY = [
    },
    {
     "n": 5,
+    "name": "Palmetum",
+    "name_he": "גן הדקלים הלאומי פלמטום",
+    "cat": "nature_viewpoint",
+    "prio": "אופציונלי",
+    "time": "14:30 - 15:25",
+    "addr": "Av. la Constitución, 5, 38005 Santa Cruz de Tenerife",
+    "lat": 28.4526,
+    "lng": -16.2547,
+    "maps": "https://www.google.com/maps/search/?api=1&query=Palmetum+Santa+Cruz+de+Tenerife",
+    "notes": "אוסף הדקלים הגדול באירופה על גבעה מעל האוקיינוס (פתוח עד 18:00, כניסה אחרונה 17:00)."
+   },
+   {
+    "n": 6,
     "name": "Basílica de Nuestra Señora de Candelaria",
     "name_he": "בזיליקת קנדלריה ו-9 פסלי מלכי הגואנצ'ים",
     "cat": "attraction_must",
     "prio": "מומלץ",
-    "time": "15:15 - 16:15",
+    "time": "15:50 - 17:15",
     "addr": "Plaza de la Patrona de Canarias, 1, 38530 Candelaria",
     "lat": 28.3512,
     "lng": -16.3688,
     "maps": "https://www.google.com/maps/search/?api=1&query=Basilica+de+Nuestra+Senora+de+Candelaria",
-    "notes": "הפטרונית השחורה של האיים הקנריים ו-9 פסלי הברונזה הענקיים מול האוקיינוס."
-   },
-   {
-    "n": 6,
-    "name": "Jardín Botánico Puerto de la Cruz",
-    "name_he": "הגן הבוטני המלכותי",
-    "cat": "nature_viewpoint",
-    "prio": "אופציונלי",
-    "time": "16:45 - 17:30",
-    "addr": "Calle Retama, 2, 38400 Puerto de la Cruz",
-    "lat": 28.4116,
-    "lng": -16.5332,
-    "maps": "https://www.google.com/maps/search/?api=1&query=Jardin+Botanico+Puerto+de+la+Cruz",
-    "notes": "גן בוטני היסטורי מ-1788 ועץ פיקוס ענק בן 200 שנה (כניסה 3 יורו)."
+    "notes": "הבזיליקה המרכזית של האיים הקנריים על קו המים וטיילת החוף (פסלי הכיכר הוסרו זמנית לשיפוץ)."
    },
    {
     "n": 7,
+    "name": "Pirámides de Güímar",
+    "name_he": "הפירמידות של גוימאר",
+    "cat": "culture_city",
+    "prio": "אופציונלי",
+    "time": "16:15 - 17:15",
+    "addr": "Calle Chacona, s/n, 38500 Güímar",
+    "lat": 28.321,
+    "lng": -16.4139,
+    "maps": "https://www.google.com/maps/search/?api=1&query=Piramides+de+Guimar+Tenerife",
+    "notes": "פארק אתנוגרפי וגן בוטני עם 6 פירמידות מדרגות מאבן לבה וגן הרעילים (פתוח כל יום 10:00–18:00 כולל ראשון 06.12)."
+   },
+   {
+    "n": 8,
     "name": "Parking Las Quinteras",
     "name_he": "חניון לאס קינטראס - לה לגונה",
     "cat": "logistics",
     "prio": "חובה",
-    "time": "19:00 - 22:00",
+    "time": "17:40 - 21:45",
     "addr": "Calle las Quinteras, 38201 San Cristóbal de La Laguna",
     "lat": 28.4878,
     "lng": -16.3195,
     "maps": "https://www.google.com/maps/search/?api=1&query=Parking+Las+Quinteras+La+Laguna",
-    "notes": "חניון מרווח ונוח 350 מטר ממרכז העיר העתיקה (אירועי המרתון הסתיימו ב-18:00)."
+    "notes": "הגעה ישירה מ-Candelaria (~25 דק') ללא חזרה לפורטו דה לה קרוז! מרתון K42 מסתיים ב-18:00."
    },
    {
-    "n": 8,
+    "n": 9,
     "name": "Teatro Leal",
     "name_he": "תיאטרון לאל - מופע פסטיבל הגוספל ה-21",
     "cat": "attraction_must",
     "prio": "חובה",
-    "time": "20:00 - 21:45",
+    "time": "19:30 - 21:45",
     "addr": "Calle Obispo Rey Redondo, 50, 38201 San Cristóbal de La Laguna",
     "lat": 28.4883,
     "lng": -16.3162,
@@ -469,17 +494,20 @@ const ITINERARY = [
    {
     "time": "15:20–15:55",
     "tag": "נסיעה",
-    "html": "<strong>נסיעה צפונה בכביש <code>TF-5</code> אל עמק אורוטבה וסנטה אורסולה.</strong>",
+    "html": "<strong>נסיעה צפונה בכביש <code>TF-5</code> אל עמק אורוטבה וסנטה אורסולה:</strong> <em>(אופציה בדרך מ-<code>Playa de Las Teresitas</code>: עצירת יד שנייה ב-<strong><code>Kish Vintage</code></strong> ב-<code>Santa Cruz</code>, רחוב <code>Calle Suárez Guerra, 7</code>, פתוחה שני <code>11:00–14:00</code> ו-<code>17:00–20:00</code>)</em>.",
     "sub": [],
-    "stops": []
+    "stops": [
+     7
+    ]
    },
    {
     "time": "15:55–16:25",
     "tag": "מומלץ",
-    "html": "<strong>תצפית <code>Mirador de Humboldt</code> ועצירת צילום מול פסל הענקית <code>La Giganta</code> בפארק <code>La Quinta</code>:</strong> תצפית על כל מרבד הבננות של העמק וצילום מול פסל אמא אדמה החי המכוסה צמחים מול טיידה.",
+    "html": "<strong>תצפית <code>Mirador de Humboldt</code> ועצירת צילום מול פסל הענקית <code>La Giganta</code> בפארק <code>La Quinta</code>:</strong> תצפית על כל מרבד הבננות של העמק וצילום מול פסל אמא אדמה החי המכוסה צמחים מול טיידה. <em>(אופציונלי בעמק אורוטבה: <strong><code>Multicentro Comercial El Trompo</code></strong> – קניון + <code>El Corte Inglés Outlet</code>, פתוח שני <code>10:00–22:00</code>; וכן אופציית <strong><code>Guachinche Los Gómez</code></strong> לצהריים/ערב קנרי אותנטי)</em>.",
     "sub": [],
     "stops": [
-     7
+     8,
+     9
     ]
    },
    {
@@ -495,7 +523,7 @@ const ITINERARY = [
     "html": "<strong>פארק המצוקים <code>Parque Los Lavaderos</code> / <code>Mirador de Las Breñas</code> ושקיעה מלאה מול טיידה:</strong> גנים תלויים בגובה 300 מטר מעל הים, כוס קפה/קאווה מול שקיעת השמש המרהיבה בים ב-<strong><code>18:10</code></strong> מול צוקי החוף והר טיידה!",
     "sub": [],
     "stops": [
-     8
+     10
     ]
    },
    {
@@ -508,9 +536,14 @@ const ITINERARY = [
    {
     "time": "18:45–19:45",
     "tag": "מומלץ",
-    "html": "<strong>שיטוט ערב חג ברחובות הקולוניאליים המוארים של לה לגונה וארוחת טאפאס:</strong> אווירת ערב חג ה-<code>Inmaculada Concepción</code>, אורות חג מולד ברחובות העיר העתיקה ועצירה לטאפאס מקומי ויין.",
-    "sub": [],
-    "stops": []
+    "html": "<strong>חנויות וינטג' ויד שנייה, שיטוט ערב חג בלה לגונה וטאפאס:</strong>",
+    "sub": [
+     "<strong>חנויות יד שנייה ווינטג' פעילות ב-<code>La Laguna</code>:</strong> <strong><code>TRÂSHT Vintage &amp; Upcycling</code></strong> (<code>Calle Heraclio Sánchez, 17</code> – פתוחה בשני <strong><code>17:00–20:00</code></strong>!) ו-<strong><code>La Polilla</code></strong> (<code>Calle del Juego, 7</code>, במתחם <code>Café 7</code>).",
+     "אווירת ערב חג ה-<code>Inmaculada Concepción</code>, אורות חג מולד ב-<code>Calle Carrera</code>, <strong><code>Catedral de San Cristóbal de La Laguna</code></strong>, <strong><code>Plaza del Adelantado</code></strong> ושוק חג המולד ב-<strong><code>Plaza del Cristo</code></strong>, ועצירה לטאפאס מקומי ויין."
+    ],
+    "stops": [
+     11
+    ]
    },
    {
     "time": "19:45–20:45",
@@ -518,7 +551,7 @@ const ITINERARY = [
     "html": "<strong>צפייה בתהלוכת הלפידים המסורתית (<code>Procesión de las Antorchas</code>):</strong> תהלוכת לפידים ונרות מרשימה וייחודית היוצאת מכנסיית <code>Parroquia Matriz de Nuestra Señora de la Concepción</code> וצועדת ברחובות הקולוניאליים הצרים. מראה אותנטי, מרגש ופוטוגני תחת אור הלהבות המרצדות.",
     "sub": [],
     "stops": [
-     9
+     12
     ]
    },
    {
@@ -620,6 +653,19 @@ const ITINERARY = [
    },
    {
     "n": 7,
+    "name": "Kish Vintage",
+    "name_he": "קיש וינטג' (חנות יד שנייה, סנטה קרוז)",
+    "cat": "culture_city",
+    "prio": "אופציונלי",
+    "time": "15:25 - 15:50",
+    "addr": "Calle Suárez Guerra, 7, 38002 Santa Cruz de Tenerife",
+    "lat": 28.4682,
+    "lng": -16.2504,
+    "maps": "https://www.google.com/maps/search/?api=1&query=Kish+Vintage+Santa+Cruz+de+Tenerife",
+    "notes": "חנות יד שנייה ווינטג' בסנטה קרוז (פתוחה שני–שישי 11:00–14:00 ו-17:00–20:00, סגורה בסופ\"ש)."
+   },
+   {
+    "n": 8,
     "name": "Mirador de Humboldt & Estatua La Giganta",
     "name_he": "תצפית הומבולדט ופסל הענקית לה חיגנטה",
     "cat": "nature_viewpoint",
@@ -632,7 +678,20 @@ const ITINERARY = [
     "notes": "תצפית על עמק אורוטבה וצילום מול פסל אמא אדמה החי המכוסה צמחים בפארק La Quinta."
    },
    {
-    "n": 8,
+    "n": 9,
+    "name": "Multicentro Comercial El Trompo",
+    "name_he": "קניון ואאוטלט אל טרומפו (לה אורוטבה)",
+    "cat": "culture_city",
+    "prio": "אופציונלי",
+    "time": "16:00 - 16:45",
+    "addr": "Calle Molinos de Gofio, 2, 38312 La Orotava",
+    "lat": 28.3963,
+    "lng": -16.5177,
+    "maps": "https://www.google.com/maps/search/?api=1&query=Multicentro+Comercial+El+Trompo+La+Orotava+Tenerife",
+    "notes": "קניון מרכזי בצפון הכולל את El Corte Inglés Outlet (פתוח שני 10:00–22:00)."
+   },
+   {
+    "n": 10,
     "name": "Parque Los Lavaderos & Mirador de Las Breñas",
     "name_he": "פארק לוס לבאדרוס ותצפית השקיעה באל סאוזל",
     "cat": "nature_viewpoint",
@@ -645,7 +704,20 @@ const ITINERARY = [
     "notes": "גנים תלויים בגובה 300 מ' מעל הים ושקיעה מלאה מול הר טיידה ב-18:10."
    },
    {
-    "n": 9,
+    "n": 11,
+    "name": "TRÂSHT Vintage & Upcycling",
+    "name_he": "טראשט וינטג' ויד שנייה (לה לגונה)",
+    "cat": "culture_city",
+    "prio": "מומלץ",
+    "time": "18:45 - 19:45",
+    "addr": "Calle Heraclio Sánchez, 17, 38204 San Cristóbal de La Laguna",
+    "lat": 28.4877,
+    "lng": -16.3168,
+    "maps": "https://www.google.com/maps/search/?api=1&query=TRASHT+Vintage+and+Upcycling+La+Laguna+Tenerife",
+    "notes": "חנות וינטג' ויד שנייה מובילה בלה לגונה (פתוחה שני 17:00–20:00!) לצד La Polilla ב-Calle del Juego 7."
+   },
+   {
+    "n": 12,
     "name": "Parroquia Matriz de Nuestra Señora de la Concepción",
     "name_he": "כנסיית הקונספסיון ותהלוכת הלפידים הלילית",
     "cat": "attraction_must",
@@ -694,11 +766,12 @@ const ITINERARY = [
     "html": "<strong>סיור רגלי ב-<code>La Orotava</code> וביקור במיצג חג המולד הענק (<code>60</code> דק'):</strong>",
     "sub": [
      "הגעה לכיכר העירייה (<strong><code>Plaza del Ayuntamiento</code></strong>): כניסה והתרשמות מ-<strong><code>Belén Monumental a tamaño real</code></strong> – אחד ממיצגי חג המולד הגדולים והמרשימים ביותר בספרד! כל הרחבה הופכת לכפר היסטורי ענק עם דמויות בגודל טבעי בלבוש פולקלור קנרי מסורתי, שחזור בעלי מלאכה עתיקים, תעלות מים ובתי אבן.",
-     "הליכה קצרה לבית המרפסות המפורסם (<strong><code>Casa de los Balcones</code></strong>) עם מרפסות העץ הקולוניאליות המגולפות מאורן קנרי."
+     "הליכה קצרה לבית המרפסות המפורסם (<strong><code>Casa de los Balcones</code></strong>) עם מרפסות העץ הקולוניאליות המגולפות מאורן קנרי, ולגנים הצרפתיים המדורגים הצמודים (<strong><code>Jardines Victoria</code> / <code>Marquesado de la Quinta Roja Garden</code></strong>) עם תצפית פנורמית על העמק והאוקיינוס."
     ],
     "stops": [
      1,
-     2
+     2,
+     3
     ]
    },
    {
@@ -707,7 +780,7 @@ const ITINERARY = [
     "html": "<strong>קפה ומאפה <code>Truchas de Batata</code> חם ב-<code>Pastelería Casa Egon</code> (<code>Calle León, 5</code>, <code>La Orotava</code>):</strong> עצירה במאפייה ההיסטורית הפועלת מ-1916 (2–3 דק' הליכה מהכיכר) לטעימת מאפה חג המולד הקנרי המסורתי הממולא בבטטה מתוקה ושקדים.",
     "sub": [],
     "stops": [
-     3
+     4
     ]
    },
    {
@@ -723,7 +796,7 @@ const ITINERARY = [
     "html": "<strong>צפייה מלאה ורגועה בתהלוכה המסורתית (<code>Solemne Procesión</code>):</strong> צפייה ברגעי השיא שבהם פסל הבתולה נישא מתוך הכנסייה אל הרחובות הקולוניאליים המרוצפים, מלווה בתזמורת העירונית של אורוטבה ואחוות הכנסייה (מרווח נוח גם אם המיסה מתארכת!). <strong>חשוב: יוצאים מהחניון לדרך לכל המאוחר ב-<code>12:55</code>!</strong>",
     "sub": [],
     "stops": [
-     4
+     5
     ]
    },
    {
@@ -749,7 +822,7 @@ const ITINERARY = [
      "תצפית פנורמית מעל העננים והליכה בשביל התצפית הפתוח <strong><code>Sendero Pico Viejo</code> (<code>PNT 12</code>)</strong> לעבר הלוע הענק של פיקו וייחו ואיי האוקיינוס."
     ],
     "stops": [
-     5
+     6
     ]
    },
    {
@@ -762,14 +835,15 @@ const ITINERARY = [
    {
     "time": "16:10–17:20",
     "tag": "מומלץ",
-    "html": "<strong>תצפית <code>Roques de García</code> (<code>16:15–16:40</code>) ועצירת התחממות ב-<code>Parador de Las Cañadas del Teide</code> (<code>16:40–17:20</code>):</strong>",
+    "html": "<strong>תצפית <code>Roques de García</code> (<code>16:15–16:40</code>), תצפית <code>Llano de Ucanca</code> ועצירת התחממות ב-<code>Parador de Las Cañadas del Teide</code> (<code>16:40–17:20</code>):</strong>",
     "sub": [
-     "נסיעה קצרה של 5 דקות אל מתחם הסלעים האייקוני <code>Roques de García</code> (סלע <code>Roque Cinchado</code> ונוף הר טיידה).",
+     "נסיעה קצרה של 5 דקות אל מתחם הסלעים האייקוני <code>Roques de García</code> (סלע <code>Roque Cinchado</code> ונוף הר טיידה) ותצפית \"מישור מאדים\" <strong><code>Llano de Ucanca Vista Point</code></strong> הצמודה.",
      "ישיבה בחלל החם והנעים של ה-<code>Parador</code> (מסעדה/קפיטריה) מול החלונות הפנורמיים אל הפסגה – מרק קנרי חם, גבינה צלויה בדבש דקלים או שתייה חמה אחרי הקור בפסגה."
     ],
     "stops": [
-     6,
-     7
+     7,
+     8,
+     9
     ]
    },
    {
@@ -778,7 +852,7 @@ const ITINERARY = [
     "html": "<strong>תצפית לועות ההתפרצות <code>Mirador de las Narices del Teide</code> מול צבעי השקיעה:</strong> עצירת צילום מרהיבה על כביש <code>TF-38</code> המשקיפה על לועות ההתפרצות של 1798 ושדות הלבה השחורים בדיוק לקראת השקיעה (<code>18:08</code>).",
     "sub": [],
     "stops": [
-     8
+     10
     ]
    },
    {
@@ -794,20 +868,23 @@ const ITINERARY = [
     "html": "<strong>צ'ק-אין, חניה פרטית והתארגנות בדירה בדרום (<code>Las Americas Pool &amp; Private Patio Apartment 10</code>):</strong> כתובת: <code>Avenida Antonio Dominguez, 42 Bloque 4 - 7, 38660 Playa de las Américas</code>. מס' אישור: <code>5739.209.307</code>. חניה פרטית שמורה ב-<code>12 €</code> ליום, פריקת מזוודות והתארגנות בדירה הממוזגת עם הפטיו הפרטי.",
     "sub": [],
     "stops": [
-     9
+     11
     ]
    },
    {
     "time": "19:30–21:30",
     "tag": "מומלץ",
-    "html": "<strong>סיור ערב ראשון בטיילת הדרום, הצטיידות בסופרמרקט וארוחת ערב איטלקית ב-<code>Bianco Restaurant</code>:</strong>",
+    "html": "<strong>סיור ערב ראשון בטיילת הדרום, מופע המזרקות המרקדות, שופינג וארוחת ערב איטלקית ב-<code>Bianco Restaurant</code>:</strong>",
     "sub": [
-     "הליכה רגלית בטיילת <code>Golden Mile</code> המוארת והצטיידות קלה במצרכים בסופרמרקט סמוך (<code>Mercadona</code> / <code>HiperDino</code>).",
+     "הליכה רגלית בטיילת <code>Golden Mile</code> המוארת וטיילת <strong><code>Playa de las Vistas</code></strong>, הצטיידות קלה בסופרמרקט סמוך (<code>Mercadona</code> / <code>HiperDino</code>), וצפייה ב<strong>מופע המזרקות המרקדות (<code>Fountain Las Americas</code> / <code>Fuente de Luz y Música</code>)</strong> מול <code>Safari Centre</code> (בכל שעה עגולה בערב: <code>20:00</code>, <code>21:00</code>).",
      "<strong>ארוחת ערב ב-<code>Bianco Restaurant</code>:</strong> מסעדה איטלקית תוססת ואיכותית ב-<code>Centro Comercial Safari</code> שעל שדרת <code>Golden Mile</code> – כ-450 מטר בלבד (6 דקות הליכה רגלית נינוחה) מדירת הדרום שלכם (ללא צורך בהזזת הרכב!).",
-     "<strong>התאמה קולינרית מושלמת:</strong> למירי מבחר עשיר של פיצות מובחרות מתנור עצים, פסטות טריות, ריזוטו, דגים כשרים וסלטים עשירים; לאיל מגוון מנות איטלקיות, בשרים, קינוחים וקוקטיילים מעולים."
+     "<strong>התאמה קולינרית מושלמת:</strong> למירי מבחר עשיר של פיצות מובחרות מתנור עצים, פסטות טריות, ריזוטו, דגים כשרים וסלטים עשירים; לאיל מגוון מנות איטלקיות, בשרים, קינוחים וקוקטיילים מעולים.",
+     "<strong><code>[אופציונלי]</code> שופינג ערב בדרום (פתוח בכל ימי השהות בדרום <code>10:00–22:00</code> כולל חגים):</strong> קניון <strong><code>Siam Mall</code></strong> (צמוד לדירה – <code>Zara</code>, <code>Massimo Dutti</code>, <code>Pull&amp;Bear</code>, <code>Mango</code>, <code>H&amp;M</code>), <strong><code>Galeón Outlet</code></strong> (אדחה – עודפי מותגים <code>30%–70%</code>), ומתחמי <code>Safari Centre</code> / <code>Américas Plaza</code> / <code>Hard Rock Cafe</code>."
     ],
     "stops": [
-     10
+     12,
+     13,
+     14
     ]
    }
   ],
@@ -843,6 +920,19 @@ const ITINERARY = [
    },
    {
     "n": 3,
+    "name": "Jardines Victoria",
+    "name_he": "גני ויקטוריה (לה אורוטבה)",
+    "cat": "nature_viewpoint",
+    "prio": "מומלץ",
+    "time": "10:30 - 11:00",
+    "addr": "Plaza de la Constitución, 38300 La Orotava",
+    "lat": 28.3905,
+    "lng": -16.5245,
+    "maps": "https://www.google.com/maps/search/?api=1&query=Marquesado+de+la+Quinta+Roja+Garden+La+Orotava+Tenerife",
+    "notes": "גנים צרפתיים מדורגים ומרהיבים הצמודים ל-Casa de los Balcones."
+   },
+   {
+    "n": 4,
     "name": "Pastelería Casa Egon",
     "name_he": "קונדיטוריית קאזה אגון מ-1916",
     "cat": "restaurant",
@@ -855,7 +945,7 @@ const ITINERARY = [
     "notes": "מאפה חג מולד חם Truchas de Batata ממולא בבטטה מתוקה ושקדים."
    },
    {
-    "n": 4,
+    "n": 5,
     "name": "Parroquia de la Concepción & Procesión de la Inmaculada",
     "name_he": "כנסיית הבארוק ויציאת התהלוכה החגיגית",
     "cat": "attraction_must",
@@ -868,7 +958,7 @@ const ITINERARY = [
     "notes": "צפייה מלאה ורגועה בתהלוכת החג המסורתית. חשוב: יציאה מהחניון לטיידה לכל המאוחר ב-12:55!"
    },
    {
-    "n": 5,
+    "n": 6,
     "name": "Teleférico del Teide",
     "name_he": "רכבל הר הגעש טיידה",
     "cat": "attraction_must",
@@ -881,7 +971,7 @@ const ITINERARY = [
     "notes": "כרטיסים 2UPU8-5EF1 (-20574, -50552) לשעה 14:30 (חובת התייצבות בשער ב-14:10!). ציוד חובה לשבילים (תקנה R0000136361): מכנסיים ארוכים, פליז/בגד חם ונעלי הליכה סגורות מחורצות. כולל תצפית La Rambleta, שביל Pico Viejo (PNT 12) ותערוכת Science and Legend."
    },
    {
-    "n": 6,
+    "n": 7,
     "name": "Roques de García & Mirador Los Azulejos",
     "name_he": "סלעי רוקס דה גרסיה ותצפית לוס אסולחוס",
     "cat": "nature_viewpoint",
@@ -894,7 +984,20 @@ const ITINERARY = [
     "notes": "סלע Roque Cinchado המפורסם, מצוקי בזלת רב-גוניים ונוף הר טיידה."
    },
    {
-    "n": 7,
+    "n": 8,
+    "name": "Llano de Ucanca Vista Point",
+    "name_he": "תצפית מישור אוקאנקה (מישור מאדים)",
+    "cat": "nature_viewpoint",
+    "prio": "מומלץ",
+    "time": "16:30 - 16:45",
+    "addr": "TF-21, Parque Nacional del Teide",
+    "lat": 28.2219,
+    "lng": -16.6305,
+    "maps": "https://www.google.com/maps/search/?api=1&query=Llano+de+Ucanca+Vista+Point+Tenerife",
+    "notes": "מישור מדברי-וולקני שנראה כמו פני מאדים, צמוד ל-Roques de García."
+   },
+   {
+    "n": 9,
     "name": "Parador de Las Cañadas del Teide",
     "name_he": "מסעדת פראדור דה לאס קניאדס דל טיידה",
     "cat": "restaurant",
@@ -907,7 +1010,7 @@ const ITINERARY = [
     "notes": "ארוחת צהריים חמה ומפנקת בחלל חם עם חלונות ענק מול הטיידה, מרק חם, גבינה צלויה ודגים."
    },
    {
-    "n": 8,
+    "n": 10,
     "name": "Mirador de las Narices del Teide",
     "name_he": "תצפית נריסס דל טיידה בכביש TF-38",
     "cat": "nature_viewpoint",
@@ -920,7 +1023,7 @@ const ITINERARY = [
     "notes": "לועות ההתפרצות ההיסטורית של 1798 ושדות הלבה השחורים בירידה לחוף הדרומי."
    },
    {
-    "n": 9,
+    "n": 11,
     "name": "Las Americas Pool & Private Patio Apartment 10",
     "name_he": "דירת דרום - פלאיה דה לאס אמריקאס",
     "cat": "lodging",
@@ -933,7 +1036,7 @@ const ITINERARY = [
     "notes": "צ'ק-אין (אישור 5739.209.307), חניה פרטית במקום (12 יורו ליום)."
    },
    {
-    "n": 10,
+    "n": 12,
     "name": "Bianco Restaurant",
     "name_he": "מסעדת ביאנקו במרכז ספארי",
     "cat": "restaurant",
@@ -944,6 +1047,32 @@ const ITINERARY = [
     "lng": -16.7288,
     "maps": "https://www.google.com/maps/search/?api=1&query=Bianco+Restaurant+Safari+Centre+Playa+de+las+Americas",
     "notes": "450 מטר ברגל מהדירה, פיצות עצים, פסטות ודגים כשרים למירי, בשרים וקוקטיילים לאיל."
+   },
+   {
+    "n": 13,
+    "name": "Fountain Las Americas",
+    "name_he": "מופע המזרקות המרקדות (לאס אמריקס)",
+    "cat": "culture_city",
+    "prio": "מומלץ",
+    "time": "20:00 - 21:00",
+    "addr": "Av. de las Américas, 38660 Playa de las Américas",
+    "lat": 28.0558,
+    "lng": -16.7313,
+    "maps": "https://www.google.com/maps/search/?api=1&query=Fountain+Las+Americas+Playa+de+las+Americas+Tenerife",
+    "notes": "מופע מים, אורות ומוזיקה בכל שעה עגולה בערב (20:00, 21:00) מול Safari Centre ו-Bianco Restaurant."
+   },
+   {
+    "n": 14,
+    "name": "Siam Mall",
+    "name_he": "קניון סיאם מול (פתוח כל יום עד 22:00)",
+    "cat": "culture_city",
+    "prio": "אופציונלי",
+    "time": "10:00 - 22:00 (ימים 4-7)",
+    "addr": "Av. Siam, 3, 38670 Costa Adeje",
+    "lat": 28.0688,
+    "lng": -16.7235,
+    "maps": "https://www.google.com/maps/search/?api=1&query=Siam+Mall+Tenerife",
+    "notes": "קניון פתוח בעיצוב תאילנדי (Zara, Massimo Dutti, Pull&Bear, Mango, H&M) – פתוח כל יום 10:00–22:00 כולל חגים."
    }
   ]
  },
@@ -1010,10 +1139,11 @@ const ITINERARY = [
    {
     "time": "15:40–17:15",
     "tag": "מומלץ",
-    "html": "<strong>כפר הדייגים היוקרתי <code>La Caleta de Adeje</code>:</strong> שיטוט רגלי על שבילי דק העץ מעל סלעי הים והמשברים, אווירה קסומה, וטעימת טאפאס דגים או שתייה מול האוקיינוס (80 דק').",
+    "html": "<strong>כפר הדייגים היוקרתי <code>La Caleta de Adeje</code>:</strong> שיטוט רגלי על שבילי דק העץ מעל סלעי הים והמשברים, אווירה קסומה, וטעימת טאפאס דגים או ארוחה מול האוקיינוס – מומלץ במיוחד: <strong><code>La Masía del Mar</code></strong> (80 דק').",
     "sub": [],
     "stops": [
-     3
+     3,
+     4
     ]
    },
    {
@@ -1022,7 +1152,7 @@ const ITINERARY = [
     "html": "<strong>טיילת החוף היוקרתית <code>Playa del Duque</code> ו-<code>Costa Adeje</code> בשקיעה:</strong> הליכה בטיילת החוף היפה ביותר בדרום וצפייה בשקיעה מוזהבת מלאה (ב-<code>18:10</code>) מעל האוקיינוס מול מרינת <code>Puerto Colón</code>.",
     "sub": [],
     "stops": [
-     4
+     5
     ]
    },
    {
@@ -1031,15 +1161,17 @@ const ITINERARY = [
     "html": "<strong>הצטיידות בסופרמרקט גדול (<code>HiperDino</code> / <code>Mercadona</code> באדחה):</strong> קניית מצרכים טריים, פירות, שישיות מים ונשנושים לטיול מערב האי של מחר.",
     "sub": [],
     "stops": [
-     5
+     6
     ]
    },
    {
     "time": "19:15–21:30",
     "tag": "מומלץ",
-    "html": "<strong>ארוחת ערב מעולה על קו המים ב-<code>Costa Adeje</code> / בדרום וחזרה לדירה.</strong>",
+    "html": "<strong>ארוחת ערב מעולה על קו המים ב-<code>Costa Adeje</code> / בדרום + <code>[אופציונלי]</code> שופינג ובילוי ערב:</strong> קניון <strong><code>Siam Mall</code></strong> (צמוד ל-<code>Siam Park</code> ולדירה, פתוח <code>10:00–22:00</code>), <strong><code>Galeón Outlet</code></strong> (אדחה, <code>10:00–22:00</code>), טיילת <strong><code>Playa de las Vistas</code></strong> ומופע המזרקות המרקדות <strong><code>Fountain Las Americas</code></strong> (<code>20:00</code>, <code>21:00</code>). חזרה לדירה.",
     "sub": [],
-    "stops": []
+    "stops": [
+     7
+    ]
    }
   ],
   "lodging": "<code>Las Americas Pool &amp; Private Patio Apartment 10</code>, <code>Playa de las Américas</code> (לילה 2 מתוך 4).",
@@ -1087,6 +1219,19 @@ const ITINERARY = [
    },
    {
     "n": 4,
+    "name": "La Masía del Mar",
+    "name_he": "מסעדת לה מאסיה דל מאר (לה קאלטה)",
+    "cat": "food_restaurant",
+    "prio": "מומלץ",
+    "time": "15:40 - 17:15",
+    "addr": "Calle El Muelle, 3, 38679 La Caleta, Adeje",
+    "lat": 28.0996,
+    "lng": -16.7544,
+    "maps": "https://www.google.com/maps/search/?api=1&query=La+Masia+del+Mar+La+Caleta+Tenerife",
+    "notes": "מסעדת הדגים הטריים המומלצת על קו המים ב-La Caleta."
+   },
+   {
+    "n": 5,
     "name": "Playa del Duque",
     "name_he": "חוף פלאיה דל דוקה בשקיעה",
     "cat": "nature_viewpoint",
@@ -1099,7 +1244,7 @@ const ITINERARY = [
     "notes": "טיילת החוף היוקרתית ביותר בדרום ושקיעה מוזהבת ב-18:10 מעל האוקיינוס."
    },
    {
-    "n": 5,
+    "n": 6,
     "name": "Mercadona CC X-Sur (Gran Sur Adeje)",
     "name_he": "סופרמרקט מרקדונה X-Sur (גראן סור אדחה)",
     "cat": "logistics",
@@ -1110,6 +1255,19 @@ const ITINERARY = [
     "lng": -16.72803,
     "maps": "https://www.google.com/maps/place/Mercadona/data=!4m7!3m6!1s0xc6a9833ad778c3f:0x977a8b96f7c33898!8m2!3d28.0881805!4d-16.7280273!16s%2Fg%2F1jglvsxb3!19sChIJP4x3rTOYagwRmDjD95aLepc",
     "notes": "קניית מצרכים טריים, פירות, שישיות מים ונשנושים לטיידה למחר."
+   },
+   {
+    "n": 7,
+    "name": "Galeón Outlet",
+    "name_he": "מתחם האאוטלט גלאון (אדחה)",
+    "cat": "culture_city",
+    "prio": "אופציונלי",
+    "time": "10:00 - 22:00 (ימים 4-7)",
+    "addr": "Av. Rosa de los Vientos, 10, 38670 Adeje",
+    "lat": 28.1173,
+    "lng": -16.7254,
+    "maps": "https://www.google.com/maps/search/?api=1&query=Galeon+Outlet+Adeje+Tenerife",
+    "notes": "מתחם האאוטלט המודרני בדרום האי עם הנחות 30%–70% (פתוח כל יום 10:00–22:00)."
    }
   ]
  },
@@ -1125,9 +1283,11 @@ const ITINERARY = [
    {
     "time": "08:40–09:30",
     "tag": "נסיעה",
-    "html": "<strong>יציאה מהדירה בדרום (ללא מזוודות ברכב!) ישירות בכביש <code>TF-1</code> ו-<code>Santiago del Teide</code> אל כפר <code>Masca</code> (<code>50</code> דק').</strong>",
+    "html": "<strong>יציאה מהדירה בדרום (ללא מזוודות ברכב!) ישירות בכביש <code>TF-1</code>, <code>Santiago del Teide</code> ותצפית העל <code>Mirador de Cherfe</code> (על כביש <code>TF-436</code>) אל כפר <code>Masca</code> (<code>50</code> דק').</strong>",
     "sub": [],
-    "stops": []
+    "stops": [
+     1
+    ]
    },
    {
     "time": "09:30–10:45",
@@ -1135,7 +1295,7 @@ const ITINERARY = [
     "html": "<strong>ביקור בוקר בכפר המבודד <code>Masca</code> לפני עומס האוטובוסים:</strong> סיור רגלי קסום בין בתי האבן ההיסטוריים, עצי הדקל והקקטוסים על רכס הסכין, חניה פנויה, צילומים פנורמיים וקפה של בוקר מול הקניון.",
     "sub": [],
     "stops": [
-     1
+     2
     ]
    },
    {
@@ -1148,7 +1308,7 @@ const ITINERARY = [
      "<strong>אפשרות ב' (חלופה מקוצרת ועשירה – חוסך ~<code>1:15</code> ש' נהיגה):</strong> חוזרים מ-<code>Masca</code> ל-<code>Los Gigantes</code> (<code>11:45–14:00</code>, תצפית, מרינה וצהריים מול המצוקים) ⬅ בריכות הבזלת הטבעיות וטיילת הים של <strong><code>Alcalá</code></strong> (<code>14:15–15:15</code>, <code>10</code> דק' מ-<code>Los Gigantes</code>) ⬅ המרכז ההיסטורי העתיק של <strong><code>Adeje</code></strong> (<code>15:40–17:00</code>: <code>Calle Grande</code>, כנסיית <code>Santa Úrsula</code> מהמאה ה-<code>16</code>, כיכר ספרד ותצפית <code>Barranco del Infierno</code> – <code>5</code> דק' מהספא)."
     ],
     "stops": [
-     2
+     3
     ]
    },
    {
@@ -1164,7 +1324,7 @@ const ITINERARY = [
     "html": "<strong>(לולאה מלאה) סיור בעיירה הקולוניאלית <code>Garachico</code>, בריכות הלבה <code>El Caletón</code> וארוחת צהריים / טאפאס:</strong> העיירה ההיסטורית שנחרבה בהתפרצות 1706 ושוקמה, מבצר <code>Castillo de San Miguel</code> ובריכות הלבה השחורות מול משברי האוקיינוס.",
     "sub": [],
     "stops": [
-     3
+     4
     ]
    },
    {
@@ -1180,7 +1340,7 @@ const ITINERARY = [
     "html": "<strong>(לולאה מלאה) ביקור ב-<code>Icod de los Vinos</code>:</strong> עץ הדרקון הקדום <strong><code>El Drago Milenario</code></strong> (בן כ-1,000 שנה), כיכר <code>Plaza de San Marcos</code> וטעימת ליקרים מקומיים.",
     "sub": [],
     "stops": [
-     4
+     5
     ]
    },
    {
@@ -1193,18 +1353,21 @@ const ITINERARY = [
    {
     "time": "15:15–16:40",
     "tag": "מומלץ",
-    "html": "<strong>תצפית <code>Mirador Archipenque</code> על מצוקי <code>Los Gigantes</code> ושיטוט קצר במרינה:</strong> תצפית מרהיבה על קירות הבזלת האדירים בגובה <code>600</code> מטר הנופלים אנכית לאוקיינוס, וזמן קפה/גלידה נינוח מול המצוקים.",
+    "html": "<strong>תצפית <code>Mirador Archipenque</code> על מצוקי <code>Los Gigantes</code>, חוף <code>Playa de los Guios</code>, בריכת הסלע <code>Charco de Isla Cangrejo</code> והמרינה:</strong> תצפית מרהיבה על קירות הבזלת האדירים בגובה <code>600</code> מטר הנופלים אנכית לאוקיינוס, ירידה אל חוף החול השחור <code>Playa de los Guios</code> ובריכת הסלע הטבעית <code>Charco de Isla Cangrejo</code> מתחת למצוקים, וזמן קפה/גלידה נינוח.",
     "sub": [],
     "stops": [
-     5
+     6,
+     7
     ]
    },
    {
     "time": "16:40–17:15",
     "tag": "נסיעה",
-    "html": "<strong>נסיעה קצרה וישירה (<code>25–30</code> דק') בכביש <code>TF-1</code> אל מתחם הספא <code>Aqua Club Termal</code> ב-<code>Costa Adeje</code>.</strong>",
+    "html": "<strong>נסיעה קצרה וישירה (<code>25–30</code> דק') בכביש <code>TF-1</code> אל מתחם הספא <code>Aqua Club Termal</code> ב-<code>Costa Adeje</code>:</strong> <em>(אופציונלי בדרך מהחוף או בחלופה המקוצרת: עצירה קלה בעיירת החוף השלווה <strong><code>Playa San Juan</code></strong>, או שופינג ב-<strong><code>Galeón Outlet</code></strong> באדחה / <strong><code>Siam Mall</code></strong>, פתוחים <code>10:00–22:00</code>)</em>.",
     "sub": [],
-    "stops": []
+    "stops": [
+     8
+    ]
    },
    {
     "time": "17:15–20:30",
@@ -1216,7 +1379,7 @@ const ITINERARY = [
      "פינוק ושחרור שרירים מושלם אחרי יום במערב האי. ביטול חינם במערכת <code>Spalopia</code> עד יום רביעי <strong><code>09.12.2026</code></strong> בשעה <strong><code>17:30</code></strong>."
     ],
     "stops": [
-     6
+     9
     ]
    },
    {
@@ -1233,6 +1396,19 @@ const ITINERARY = [
   "stops": [
    {
     "n": 1,
+    "name": "Mirador de Cherfe",
+    "name_he": "תצפית צ'רפה (בדרך למאסקה)",
+    "cat": "nature_viewpoint",
+    "prio": "מומלץ",
+    "time": "09:15 - 09:25",
+    "addr": "TF-436, 38683 Santiago del Teide",
+    "lat": 28.3016,
+    "lng": -16.8273,
+    "maps": "https://www.google.com/maps/search/?api=1&query=Mirador+de+Cherfe+Tenerife",
+    "notes": "תצפית על פנורמית על קניון מאסקה, האוקיינוס והר טיידה בדרך לכפר Masca."
+   },
+   {
+    "n": 2,
     "name": "Masca Village",
     "name_he": "הכפר המבודד מסקה",
     "cat": "nature_viewpoint",
@@ -1245,7 +1421,7 @@ const ITINERARY = [
     "notes": "הגעה מוקדמת לפני אוטובוסי התיירים – חניה פנויה וסיור רגלי קסום בכפר השודדים ההררי."
    },
    {
-    "n": 2,
+    "n": 3,
     "name": "Mirador Cruz de Hilda",
     "name_he": "תצפית הרכס קרוז דה הילדה",
     "cat": "nature_viewpoint",
@@ -1258,7 +1434,7 @@ const ITINERARY = [
     "notes": "נקודת ההחלטה הגמישה ב-11:15 (6 שעות עד הספא): המשך ללולאה המלאה (Garachico + Icod) או חזרה מקוצרת ל-Los Gigantes + Alcalá + Adeje."
    },
    {
-    "n": 3,
+    "n": 4,
     "name": "Piscinas Naturales El Caletón & Garachico",
     "name_he": "בריכות הלבה אל קלטון ומרכז גראצ'יקו",
     "cat": "nature_viewpoint",
@@ -1271,7 +1447,7 @@ const ITINERARY = [
     "notes": "בריכות הלבה השחורות שנוצרו בהתפרצות 1706, מבצר סן מיגל וטאפאס מקומי."
    },
    {
-    "n": 4,
+    "n": 5,
     "name": "El Drago Milenario",
     "name_he": "פארק עץ הדרקון העתיק באיקוד",
     "cat": "nature_viewpoint",
@@ -1284,7 +1460,7 @@ const ITINERARY = [
     "notes": "העץ העתיק והענק ביותר בעולם מסוגו (כבן 1,000 שנה) וכיכר סן מרקוס."
    },
    {
-    "n": 5,
+    "n": 6,
     "name": "Mirador Archipenque",
     "name_he": "תצפית ארצ'יפנקה על מצוקי לוס גיגאנטס בשקיעה",
     "cat": "nature_viewpoint",
@@ -1297,7 +1473,33 @@ const ITINERARY = [
     "notes": "קירות הבזלת האדירים בגובה 600 מטר נצבעים בזהב ובאדום בשקיעה (18:10)."
    },
    {
-    "n": 6,
+    "n": 7,
+    "name": "Charco de Isla Cangrejo & Playa de los Guios",
+    "name_he": "בריכת איסלה קנגרחו וחוף לוס גיוס",
+    "cat": "nature_viewpoint",
+    "prio": "מומלץ",
+    "time": "15:30 - 16:30",
+    "addr": "Calle los Guios, 38683 Acantilados de Los Gigantes",
+    "lat": 28.2454,
+    "lng": -16.8425,
+    "maps": "https://www.google.com/maps/search/?api=1&query=Charco+de+Isla+Cangrejo+Los+Gigantes+Tenerife",
+    "notes": "חוף חול שחור ובריכת סלע טבעית מרהיבה ממש מתחת למצוקי Los Gigantes."
+   },
+   {
+    "n": 8,
+    "name": "Playa San Juan",
+    "name_he": "עיירת החוף פלאיה סן חואן",
+    "cat": "nature_viewpoint",
+    "prio": "אופציונלי",
+    "time": "16:40 - 17:05",
+    "addr": "Playa San Juan, 38687 Guía de Isora",
+    "lat": 28.1806,
+    "lng": -16.8126,
+    "maps": "https://www.google.com/maps/search/?api=1&query=Playa+San+Juan+Tenerife",
+    "notes": "עיירת חוף קנרית שלווה ואותנטית בין Los Gigantes לדרום."
+   },
+   {
+    "n": 9,
     "name": "Aqua Club Termal",
     "name_he": "ספא תרמי מחומם אקווה קלאב טרמל",
     "cat": "attraction_must",
@@ -1338,7 +1540,7 @@ const ITINERARY = [
     "tag": "מומלץ",
     "html": "<strong>למירי – בוקר אישי, מפנק ומגוון בדרום (3 חלופות לבחירה חופשית בשעות <code>08:15–13:15</code>):</strong>",
     "sub": [
-     "<strong>חלופה 1 (שופינג ורוגע ברגל מהדירה):</strong> יקיצה טבעית נינוחה, קפה בוקר בפטיו הפרטי, טבילה בבריכת המתחם, ושיטוט רגלי בשדרת היוקרה <code>Golden Mile</code> ומרכזי הקניות הצמודים (<code>Safari Centre</code>, <code>Americas Plaza</code>) הפתוחים ברציפות מ-<code>10:00</code>.",
+     "<strong>חלופה 1 (שופינג ורוגע ברגל/בקרבת הדירה):</strong> יקיצה טבעית נינוחה, קפה בוקר בפטיו הפרטי, טבילה בבריכת המתחם, הליכה בטיילת <strong><code>Playa de las Vistas</code></strong> ושיטוט בשדרת היוקרה <code>Golden Mile</code> (<code>Safari Centre</code>, <code>Americas Plaza</code>, <code>Hard Rock Cafe</code>), וכן <strong><code>Siam Mall</code></strong> (<code>10:00–22:00</code>) או <strong><code>Galeón Outlet</code></strong> (<code>10:00–22:00</code>, נסיעה קצרה/מונית).",
      "<strong>חלופה 2 (שוק מרינה וחוף – <code>Mercadillo de Las Galletas</code>):</strong> שוק ססגוני של בגדים, תיקים, תכשיטים ומזכרות לאורך הטיילת במרינת <code>Las Galletas</code> (פתוח בשישי <code>09:00–14:00</code> – אידיאלי במיוחד אם איל צולל במרינה זו).",
      "<strong>חלופה 3 (שוק הפשפשים של גואזה – <code>Rastro de Guaza</code>):</strong> שוק פשפשים ומציאות עממי ומקומי בדרום (פתוח בשישי <code>09:00–14:00</code>)."
     ],
@@ -1418,7 +1620,7 @@ const ITINERARY = [
    {
     "time": "19:30 ואילך",
     "tag": "מומלץ",
-    "html": "<strong>ארוחת ערב שישי חגיגית ומסכמת של הטיול במסעדה מצוינת בדרום.</strong>",
+    "html": "<strong>ארוחת ערב שישי חגיגית ומסכמת של הטיול במסעדה מצוינת בדרום</strong> <em>(+ אופציה אחרונה למופע המזרקות המרקדות <strong><code>Fountain Las Americas</code></strong> ב-<code>20:00</code>/<code>21:00</code> או קניות אחרונות ב-<strong><code>Siam Mall</code></strong> / <strong><code>Galeón Outlet</code></strong> עד <code>22:00</code>)</em>.",
     "sub": [],
     "stops": []
    }
